@@ -26,9 +26,11 @@ printf '{"checked": "%s", "nxnative_commit": "%s", "nxnative_date": "%s"}\n' \
 rm -rf "$tmp"
 
 echo "3/4 issues in seedds/nxnative and LNPANDY/NX2Apple"
-fields='.items[] | {number, title, state, state_reason, labels: [.labels[].name], body, created_at, updated_at, closed_at, comments}'
-gh api -X GET search/issues -f q='repo:seedds/nxnative is:issue' -f per_page=100 --paginate --jq "$fields" > new1/all.jsonl
-gh api -X GET search/issues -f q='repo:LNPANDY/NX2Apple is:issue' -f per_page=100 --paginate --jq "$fields" > new2/all.jsonl
+# The repository issues endpoint, not search: search stops at 1,000 results.
+# It also lists pull requests, which carry a pull_request key; those are dropped.
+fields='.[] | select(.pull_request == null) | {number, title, state, state_reason, labels: [.labels[].name], body, created_at, updated_at, closed_at, comments}'
+gh api -X GET repos/seedds/nxnative/issues -f state=all -f per_page=100 --paginate --jq "$fields" > new1/all.jsonl
+gh api -X GET repos/LNPANDY/NX2Apple/issues -f state=all -f per_page=100 --paginate --jq "$fields" > new2/all.jsonl
 wc -l new1/all.jsonl new2/all.jsonl
 
 echo "4/4 parse, match and build"

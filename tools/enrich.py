@@ -43,7 +43,9 @@ def ent(k): x = byn[k]; return {'r': k[0], 'n': k[1], 'open': x['state'] == 'ope
 for g in games:
     keys = {k for k, x in byn.items() if any(h == g['id'] or h[:13]+'000' == g['id'] for h in x['games'])}
     keys |= {key(n) for n in C.EXTRA_LINKS.get(g['id'], [])} | {key(r[0]) for r in C.REPORTS.get(g['id'], [])}; keys -= {key(n) for n in C.EXCLUDE.get(g['id'], [])}
-    g['issues'] = [ent(k) for k in sorted(keys, key=lambda k: (k[0] != 'nx', k[1]))]
+    gone = {k for k in keys if k not in byn}
+    if gone: print('warning: issues not in the download, skipped:', g['name'], sorted(gone), file=sys.stderr)
+    g['issues'] = [ent(k) for k in sorted(keys - gone, key=lambda k: (k[0] != 'nx', k[1]))]
     g['reports'] = [{'r': key(n)[0], 'n': key(n)[1], 'k': k, 't': t} for n, k, t in C.REPORTS.get(g['id'], [])]
     if g['id'] in C.REPORTED_WORKING and g['tier'] == 'Profile only': g['tier'] = 'Reported working'
     if g['id'] in C.TIER_OVERRIDE: g['tier'] = C.TIER_OVERRIDE[g['id']]
