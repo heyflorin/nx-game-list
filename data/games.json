@@ -16,6 +16,22 @@
 "switch2": false
 },
 {
+"name": "Pokémon: Let's Go, Pikachu!",
+"id": "010003F003A34000",
+"update": "1.0.2 (v131072)",
+"status": "Profile present, not verified on a phone",
+"note": "",
+"switch2": false
+},
+{
+"name": "Axiom Verge",
+"id": "0100052004384000",
+"update": "1.0.3 (v131072)",
+"status": "Profile present, not verified on a phone",
+"note": "",
+"switch2": false
+},
+{
 "name": "Ace Attorney Investigations Collection",
 "id": "010005501E68C000",
 "update": "1.0.0.2 (v131072)",
@@ -80,9 +96,57 @@
 "switch2": false
 },
 {
+"name": "Bridge Constructor Portal",
+"id": "010016E004796000",
+"update": "1.1 (v131072)",
+"status": "Profile present, not verified on a phone",
+"note": "",
+"switch2": false
+},
+{
+"name": "Pokémon: Let's Go, Eevee!",
+"id": "0100187003A36000",
+"update": "1.0.2 (v131072)",
+"status": "Profile present, not verified on a phone",
+"note": "",
+"switch2": false
+},
+{
+"name": "Pokémon Shining Pearl",
+"id": "010018E011D92000",
+"update": "1.3.0 (v393216)",
+"status": "Profile present, not verified on a phone",
+"note": "",
+"switch2": false
+},
+{
 "name": "Atelier Ryza: Ever Darkness & the Secret Hideout DX",
 "id": "0100199023B2E000",
 "update": "1.2.0 (v65536)",
+"status": "Profile present, not verified on a phone",
+"note": "",
+"switch2": false
+},
+{
+"name": "Metroid Prime 4: Beyond",
+"id": "010019A01E2F2000",
+"update": "1.1.0 (v131072)",
+"status": "Profile present, not verified on a phone",
+"note": "",
+"switch2": false
+},
+{
+"name": "Diablo III: Eternal Collection",
+"id": "01001B300B9BE000",
+"update": "2.7.7.92380 (v1441792)",
+"status": "Profile present, not verified on a phone",
+"note": "",
+"switch2": false
+},
+{
+"name": "FIFA 23 Legacy Edition",
+"id": "01001C8016B4E000",
+"update": "1.0.3 (v196608)",
 "status": "Profile present, not verified on a phone",
 "note": "",
 "switch2": false
@@ -112,8 +176,64 @@
 "switch2": false
 },
 {
+"name": "Apollo Justice: Ace Attorney Trilogy",
+"id": "010020D01B890000",
+"update": "1.0.1 (v65536)",
+"status": "Profile present, not verified on a phone",
+"note": "",
+"switch2": false
+},
+{
 "name": "Well Dweller",
 "id": "0100217023F6C000",
+"update": "None (v0)",
+"status": "Profile present, not verified on a phone",
+"note": "",
+"switch2": false
+},
+{
+"name": "Fate/stay night REMASTERED",
+"id": "010023301E41C000",
+"update": "1.4.1 (v589824)",
+"status": "Profile present, not verified on a phone",
+"note": "",
+"switch2": false
+},
+{
+"name": "stitch.",
+"id": "010025801CEA8000",
+"update": "1.2 (v65536)",
+"status": "Profile present, not verified on a phone",
+"note": "",
+"switch2": false
+},
+{
+"name": "BioShock 2 Remastered",
+"id": "01002620102C6000",
+"update": "1.0.2 (v65536)",
+"status": "Profile present, not verified on a phone",
+"note": "",
+"switch2": false
+},
+{
+"name": "Slay the Spire",
+"id": "010026300BA4A000",
+"update": "None (v0)",
+"status": "Profile present, not verified on a phone",
+"note": "",
+"switch2": false
+},
+{
+"name": "Divinity: Original Sin 2 - Definitive Edition",
+"id": "010027400CDC6000",
+"update": "1.0.12 (v786432)",
+"status": "Profile present, not verified on a phone",
+"note": "",
+"switch2": false
+},
+{
+"name": "ŌKAMI HD",
+"id": "0100276009872000",
 "update": "None (v0)",
 "status": "Profile present, not verified on a phone",
 "note": "",
@@ -144,6 +264,14 @@
 "switch2": false
 },
 {
+"name": "DOOM 3",
+"id": "010029D00E740000",
+"update": "1.0.5 (v327680)",
+"status": "Profile present, not verified on a phone",
+"note": "",
+"switch2": false
+},
+{
 "name": "Hyrule Warriors: Age of Calamity",
 "id": "01002B00111A2000",
 "update": "1.3.0 (v327680)",
@@ -163,6 +291,14 @@
 "name": "Baba Is You",
 "id": "01002CD00A51C000",
 "update": "1.0.12 (v786432)",
+"status": "Profile present, not verified on a phone",
+"note": "",
+"switch2": false
+},
+{
+"name": "Mega Man Legacy Collection",
+"id": "01002D4007AE0000",
+"update": "1.0.3 (v196608)",
 "status": "Profile present, not verified on a phone",
 "note": "",
 "switch2": false
@@ -224,10 +360,34 @@
 "switch2": false
 },
 {
+"name": "A Little to the Left",
+"id": "0100354017668000",
+"update": "3.6.0 (v1179648)",
+"status": "Profile present, not verified on a phone",
+"note": "",
+"switch2": false
+},
+{
+"name": "DRAGON BALL: Sparking! ZERO",
+"id": "010035F022078000",
+"update": "2.0.76 (v327680)",
+"status": "Profile present, not verified on a phone",
+"note": "60 fps, up to 120 on the Mac",
+"switch2": false
+},
+{
 "name": "The Great Ace Attorney Chronicles",
 "id": "010036E00FB20000",
 "update": "None (v0)",
 "status": "Playable on an iPhone (upstream)",
+"note": "",
+"switch2": false
+},
+{
+"name": "Pentiment",
+"id": "010036F01AE9E000",
+"update": "1.3.2 (v131072)",
+"status": "Profile present, not verified on a phone",
 "note": "",
 "switch2": false
 },
@@ -243,6 +403,14 @@
 "name": "FINAL FANTASY TACTICS - The Ivalice Chronicles",
 "id": "010038B015560000",
 "update": "1.4.0 (v393216)",
+"status": "Profile present, not verified on a phone",
+"note": "",
+"switch2": false
+},
+{
+"name": "Outer Wilds",
+"id": "01003DC0144B6000",
+"update": "1.1.15.1027 (v327680)",
 "status": "Profile present, not verified on a phone",
 "note": "",
 "switch2": false
@@ -272,6 +440,22 @@
 "switch2": false
 },
 {
+"name": "DRAGON QUEST BUILDERS 2",
+"id": "010042000A986000",
+"update": "1.7.3d (v393216)",
+"status": "Profile present, not verified on a phone",
+"note": "",
+"switch2": false
+},
+{
+"name": "Factorio",
+"id": "01004200189F4000",
+"update": "2.0.76 (v2031616)",
+"status": "Profile present, not verified on a phone",
+"note": "",
+"switch2": false
+},
+{
 "name": "Subnautica",
 "id": "0100429011144000",
 "update": "1.23.83358 (v458752)",
@@ -280,9 +464,41 @@
 "switch2": false
 },
 {
+"name": "LEGO Star Wars: The Skywalker Saga",
+"id": "010042D00D900000",
+"update": "1.10.0 (v589824)",
+"status": "Profile present, not verified on a phone",
+"note": "",
+"switch2": false
+},
+{
+"name": "Sid Meier's Civilization VI",
+"id": "010044500C182000",
+"update": "1.2.19 (v1638400)",
+"status": "Profile present, not verified on a phone",
+"note": "",
+"switch2": false
+},
+{
+"name": "Xenoblade Chronicles X: Definitive Edition",
+"id": "0100453019AA8000",
+"update": "1.0.1 (v65536)",
+"status": "Profile present, not verified on a phone",
+"note": "",
+"switch2": false
+},
+{
 "name": "13 Sentinels: Aegis Rim (Japan)",
 "id": "010045C014650000",
 "update": "None (v0)",
+"status": "Profile present, not verified on a phone",
+"note": "",
+"switch2": false
+},
+{
+"name": "Bloodstained: Curse of the Moon 2",
+"id": "01004680124E6000",
+"update": "1.3.2 (v327680)",
 "status": "Profile present, not verified on a phone",
 "note": "",
 "switch2": false
@@ -312,9 +528,25 @@
 "switch2": false
 },
 {
+"name": "Bloodstained: Curse of the Moon",
+"id": "01004B800AF5A000",
+"update": "1.1.1 (v131072)",
+"status": "Profile present, not verified on a phone",
+"note": "",
+"switch2": false
+},
+{
 "name": "Kirby and the Forgotten Land",
 "id": "01004D300C5AE000",
 "update": "1.1.0 (v65536)",
+"status": "Profile present, not verified on a phone",
+"note": "",
+"switch2": false
+},
+{
+"name": "Resident Evil",
+"id": "010050F00BC1A000",
+"update": "None (v0)",
 "status": "Profile present, not verified on a phone",
 "note": "",
 "switch2": false
@@ -325,6 +557,14 @@
 "update": "1.1.1 (v131072)",
 "status": "Playable on an iPhone (upstream)",
 "note": "60 fps with 1.1.1",
+"switch2": false
+},
+{
+"name": "DRAGON BALL Z: KAKAROT + A NEW POWER AWAKENS SET",
+"id": "010051C0134F8000",
+"update": "1.70 (v1048576)",
+"status": "Profile present, not verified on a phone",
+"note": "",
 "switch2": false
 },
 {
@@ -352,6 +592,14 @@
 "switch2": false
 },
 {
+"name": "SD GUNDAM G GENERATION CROSS RAYS",
+"id": "010055700CEA8000",
+"update": "1.6.3 (v720896)",
+"status": "Profile present, not verified on a phone",
+"note": "",
+"switch2": false
+},
+{
 "name": "Fire Emblem: Three Houses",
 "id": "010055D009F78000",
 "update": "1.2.0 (v327680)",
@@ -368,6 +616,14 @@
 "switch2": false
 },
 {
+"name": "TSUKIHIME A piece of blue glass moon",
+"id": "010057A01E4D4000",
+"update": "1.0.2 (v131072)",
+"status": "Profile present, not verified on a phone",
+"note": "",
+"switch2": false
+},
+{
 "name": "OCTOPATH TRAVELER",
 "id": "010057D006492000",
 "update": "1.0.5 (v327680)",
@@ -380,6 +636,14 @@
 "id": "01005CA01580E000",
 "update": "1.0.2 (v65536)",
 "status": "Playable on an iPhone (upstream)",
+"note": "",
+"switch2": false
+},
+{
+"name": "Rayman Legends: Definitive Edition",
+"id": "01005FF002E2A000",
+"update": "1.2 (v131072)",
+"status": "Profile present, not verified on a phone",
 "note": "",
 "switch2": false
 },
@@ -400,6 +664,14 @@
 "switch2": false
 },
 {
+"name": "Ori and the Blind Forest: Definitive Edition",
+"id": "010061D00DB74000",
+"update": "1.0.2 (v131072)",
+"status": "Profile present, not verified on a phone",
+"note": "",
+"switch2": false
+},
+{
 "name": "Big Brain Academy: Brain vs. Brain",
 "id": "0100620012D6E000",
 "update": "1.2.0 (v131072)",
@@ -411,6 +683,22 @@
 "name": "Persona 4 Golden",
 "id": "010062B01525C000",
 "update": "1.0.2 (v131072)",
+"status": "Profile present, not verified on a phone",
+"note": "",
+"switch2": false
+},
+{
+"name": "Digimon Story Time Stranger",
+"id": "010062E01FE0C000",
+"update": "1.2.2 (v262144)",
+"status": "Profile present, not verified on a phone",
+"note": "",
+"switch2": false
+},
+{
+"name": "Cytus α",
+"id": "010063100B2C2000",
+"update": "1.0.6 (v393216)",
 "status": "Profile present, not verified on a phone",
 "note": "",
 "switch2": false
@@ -435,6 +723,22 @@
 "name": "Dead Cells",
 "id": "0100646009FBE000",
 "update": "1.25.0 (v3014656)",
+"status": "Profile present, not verified on a phone",
+"note": "",
+"switch2": false
+},
+{
+"name": "Borderlands: Game of the Year Edition",
+"id": "010064800F66A000",
+"update": "1.0.2 (v131072)",
+"status": "Profile present, not verified on a phone",
+"note": "",
+"switch2": false
+},
+{
+"name": "Star Ocean: The Second Story R",
+"id": "010065301A2E0000",
+"update": "1.1.0 (v196608)",
 "status": "Profile present, not verified on a phone",
 "note": "",
 "switch2": false
@@ -480,6 +784,14 @@
 "switch2": false
 },
 {
+"name": "NARUTO SHIPPUDEN: Ultimate Ninja STORM 3 Full Burst",
+"id": "01006BB00800A000",
+"update": "1.0.1 (v65536)",
+"status": "Profile present, not verified on a phone",
+"note": "",
+"switch2": false
+},
+{
 "name": "The Legend of Zelda: Link's Awakening",
 "id": "01006BB00C6F0000",
 "update": "1.1.0 (v131072)",
@@ -496,11 +808,27 @@
 "switch2": false
 },
 {
+"name": "Oceanhorn 2: Knights of the Lost Realm",
+"id": "01006CB010840000",
+"update": "1.1 (v65536)",
+"status": "Profile present, not verified on a phone",
+"note": "",
+"switch2": false
+},
+{
 "name": "Mario & Luigi: Brothership",
 "id": "01006D0017F7A000",
 "update": "None (v0)",
 "status": "Profile present, not verified on a phone",
 "note": "up to 120 fps",
+"switch2": false
+},
+{
+"name": "BRAVELY DEFAULT Ⅱ",
+"id": "01006DC010326000",
+"update": "None (v0)",
+"status": "Profile present, not verified on a phone",
+"note": "",
 "switch2": false
 },
 {
@@ -520,10 +848,26 @@
 "switch2": false
 },
 {
+"name": "Fate/hollow ataraxia REMASTERED",
+"id": "010070E022546000",
+"update": "1.0.2 b723 (v131072)",
+"status": "Profile present, not verified on a phone",
+"note": "",
+"switch2": false
+},
+{
 "name": "AI: THE SOMNIUM FILES - nirvanA Initiative",
 "id": "0100713016CCC000",
 "update": "1.0.2 (v131072)",
 "status": "Playable on an iPhone (upstream)",
+"note": "",
+"switch2": false
+},
+{
+"name": "Diablo II: Resurrected",
+"id": "0100726014352000",
+"update": "1.0.34.0 (v2228224)",
+"status": "Profile present, not verified on a phone",
 "note": "",
 "switch2": false
 },
@@ -536,9 +880,25 @@
 "switch2": false
 },
 {
+"name": "ULTRA STREET FIGHTER II: The Final Challengers",
+"id": "01007330027EE000",
+"update": "1.1.1 (v131072)",
+"status": "Profile present, not verified on a phone",
+"note": "",
+"switch2": false
+},
+{
 "name": "Xenoblade Chronicles 3",
 "id": "010074F013262000",
 "update": "2.2.1 (v720896)",
+"status": "Profile present, not verified on a phone",
+"note": "",
+"switch2": false
+},
+{
+"name": "Alien: Isolation",
+"id": "010075D00E8BA000",
+"update": "1.1.5_64113 (v327680)",
 "status": "Profile present, not verified on a phone",
 "note": "",
 "switch2": false
@@ -552,10 +912,42 @@
 "switch2": false
 },
 {
+"name": "Cozy Land",
+"id": "0100777022394000",
+"update": "None (v0)",
+"status": "Profile present, not verified on a phone",
+"note": "",
+"switch2": false
+},
+{
+"name": "Red Dead Redemption",
+"id": "01007820196A6000",
+"update": "1.0.7 (v458752)",
+"status": "Profile present, not verified on a phone",
+"note": "",
+"switch2": false
+},
+{
+"name": "DRAGON BALL XENOVERSE 2 FOR NINTENDO SWITCH",
+"id": "010078D000F88000",
+"update": "1.26.01 (v2621440)",
+"status": "Profile present, not verified on a phone",
+"note": "",
+"switch2": false
+},
+{
 "name": "Bayonetta 2",
 "id": "01007960049A0000",
 "update": "1.2 (v131072)",
 "status": "Playable on an iPhone (upstream)",
+"note": "",
+"switch2": false
+},
+{
+"name": "Trails in the Sky 2nd Chapter",
+"id": "01007A2027548000",
+"update": "1.0.4 (v393216)",
+"status": "Profile present, not verified on a phone",
 "note": "",
 "switch2": false
 },
@@ -568,10 +960,50 @@
 "switch2": false
 },
 {
+"name": "Devil May Cry 3 Special Edition",
+"id": "01007B600D5BC000",
+"update": "1.0.1 (v65536)",
+"status": "Profile present, not verified on a phone",
+"note": "",
+"switch2": false
+},
+{
 "name": "Portal",
 "id": "01007BB017812000",
 "update": "1.0.3 (v196608)",
 "status": "Playable on an iPhone (upstream)",
+"note": "",
+"switch2": false
+},
+{
+"name": "Ace Angler: Fishing Spirits",
+"id": "01007C50132C8000",
+"update": "1.2.3 (v589824)",
+"status": "Profile present, not verified on a phone",
+"note": "",
+"switch2": false
+},
+{
+"name": "Volcano Princess",
+"id": "01007CB025C58000",
+"update": "1.0.2 (v131072)",
+"status": "Profile present, not verified on a phone",
+"note": "",
+"switch2": false
+},
+{
+"name": "Oceanhorn: Monster of Uncharted Seas",
+"id": "01007D7001D0E000",
+"update": "1.0.1 (v65536)",
+"status": "Profile present, not verified on a phone",
+"note": "",
+"switch2": false
+},
+{
+"name": "Guacamelee! 2",
+"id": "01007E100456C000",
+"update": "1.0.4 (v262144)",
+"status": "Profile present, not verified on a phone",
 "note": "",
 "switch2": false
 },
@@ -592,10 +1024,50 @@
 "switch2": false
 },
 {
+"name": "Assassin's Creed III Remastered",
+"id": "01007F600B134000",
+"update": "None (v0)",
+"status": "Profile present, not verified on a phone",
+"note": "",
+"switch2": false
+},
+{
+"name": "Persona 5 Strikers",
+"id": "0100801011C3E000",
+"update": "None (v0)",
+"status": "Profile present, not verified on a phone",
+"note": "",
+"switch2": false
+},
+{
+"name": "Boomerang Fu",
+"id": "010081A00EE62000",
+"update": "1.3.7 (v1441792)",
+"status": "Profile present, not verified on a phone",
+"note": "",
+"switch2": false
+},
+{
+"name": "L.A. Noire",
+"id": "0100830004FB6000",
+"update": "1.2 (v131072)",
+"status": "Profile present, not verified on a phone",
+"note": "",
+"switch2": false
+},
+{
 "name": "BALL x PIT",
 "id": "010086A022444000",
 "update": "1.293 (v393216)",
 "status": "Playable on an iPhone (upstream)",
+"note": "",
+"switch2": false
+},
+{
+"name": "Persona 5 Tactica",
+"id": "010087701B092000",
+"update": "1.1.0 (v262144)",
+"status": "Profile present, not verified on a phone",
 "note": "",
 "switch2": false
 },
@@ -611,6 +1083,14 @@
 "name": "SteamWorld Heist II",
 "id": "010089C01E9CA000",
 "update": "1.5.1 (v262144)",
+"status": "Profile present, not verified on a phone",
+"note": "",
+"switch2": false
+},
+{
+"name": "FINAL FANTASY VIII Remastered",
+"id": "01008B900DC0A000",
+"update": "1.0.1_5 (v196608)",
 "status": "Profile present, not verified on a phone",
 "note": "",
 "switch2": false
@@ -632,10 +1112,26 @@
 "switch2": false
 },
 {
+"name": "The Legend of Heroes: Trails into Reverie",
+"id": "01008CB0156BC000",
+"update": "1.0.4 (v262144)",
+"status": "Profile present, not verified on a phone",
+"note": "",
+"switch2": false
+},
+{
 "name": "The Legend of Zelda: Echoes of Wisdom",
 "id": "01008CF01BAAC000",
 "update": "1.1.0 (v196608)",
 "status": "Playable on an iPhone (upstream)",
+"note": "",
+"switch2": false
+},
+{
+"name": "Super Nintendo Entertainment System – Nintendo Classics",
+"id": "01008D300C50C000",
+"update": "6.0.0 (v1966080)",
+"status": "Profile present, not verified on a phone",
 "note": "",
 "switch2": false
 },
@@ -648,6 +1144,14 @@
 "switch2": false
 },
 {
+"name": "The Rogue Prince of Persia",
+"id": "01008D9022462000",
+"update": "1.1.0 (v262144)",
+"status": "Profile present, not verified on a phone",
+"note": "60 fps, up to 120 on the Mac",
+"switch2": false
+},
+{
 "name": "Pokémon Shield",
 "id": "01008DB008C2C000",
 "update": "1.3.2 (v458752)",
@@ -656,9 +1160,49 @@
 "switch2": false
 },
 {
+"name": "Ori and the Will of the Wisps",
+"id": "01008DD013200000",
+"update": "1.2.1 (v196608)",
+"status": "Profile present, not verified on a phone",
+"note": "",
+"switch2": false
+},
+{
+"name": "South Park: The Fractured But Whole",
+"id": "01008F2005154000",
+"update": "1.05 (v327680)",
+"status": "Profile present, not verified on a phone",
+"note": "",
+"switch2": false
+},
+{
+"name": "UnMetal",
+"id": "01008F4014A74000",
+"update": "1.2.0 (v262144)",
+"status": "Profile present, not verified on a phone",
+"note": "",
+"switch2": false
+},
+{
 "name": "Pokémon Violet",
 "id": "01008F6008C5E000",
 "update": "None (v0)",
+"status": "Profile present, not verified on a phone",
+"note": "",
+"switch2": false
+},
+{
+"name": "Sonic Superstars",
+"id": "01008F701C074000",
+"update": "1.1.8 (v327680)",
+"status": "Profile present, not verified on a phone",
+"note": "",
+"switch2": false
+},
+{
+"name": "It Takes Two",
+"id": "010092A0172E4000",
+"update": "1.0.3 (v196608)",
 "status": "Profile present, not verified on a phone",
 "note": "",
 "switch2": false
@@ -688,9 +1232,33 @@
 "switch2": false
 },
 {
+"name": "South Park: The Stick of Truth",
+"id": "010095300B6A4000",
+"update": "1.01 (v65536)",
+"status": "Profile present, not verified on a phone",
+"note": "",
+"switch2": false
+},
+{
+"name": "Atelier Ryza 3: Alchemist of the End & the Secret Key",
+"id": "010095E018944000",
+"update": "1.6.0 (v524288)",
+"status": "Profile present, not verified on a phone",
+"note": "",
+"switch2": false
+},
+{
 "name": "Super Mario Party Jamboree",
 "id": "0100965017338000",
 "update": "2.3.0 (v458752)",
+"status": "Profile present, not verified on a phone",
+"note": "",
+"switch2": false
+},
+{
+"name": "CAPTAIN TSUBASA 2: WORLD FIGHTERS",
+"id": "01009720213B0000",
+"update": "1.0.6 (v327680)",
 "status": "Profile present, not verified on a phone",
 "note": "",
 "switch2": false
@@ -704,10 +1272,34 @@
 "switch2": false
 },
 {
+"name": "METAL GEAR SOLID: Peace Walker - Master Collection Version",
+"id": "010099801C4FA000",
+"update": "1.3.0 (v131072)",
+"status": "Profile present, not verified on a phone",
+"note": "",
+"switch2": false
+},
+{
 "name": "Super Mario Galaxy",
 "id": "010099C022B96000",
 "update": "1.3.1 (v327680)",
 "status": "Playable on an iPhone (upstream)",
+"note": "",
+"switch2": false
+},
+{
+"name": "Atelier Ryza 2: Lost Legends & the Secret Fairy",
+"id": "01009A9012022000",
+"update": "1.0.7 (v458752)",
+"status": "Profile present, not verified on a phone",
+"note": "",
+"switch2": false
+},
+{
+"name": "The Binding of Isaac: Rebirth",
+"id": "01009BC00C38A000",
+"update": "None (v0)",
+"status": "Profile present, not verified on a phone",
 "note": "",
 "switch2": false
 },
@@ -732,6 +1324,14 @@
 "id": "0100A00019DE0000",
 "update": "1.0.137848 (v1)",
 "status": "Verified here — builds, installs and runs on an iPhone, 33-file archive",
+"note": "",
+"switch2": false
+},
+{
+"name": "The Witcher 3: Wild Hunt — Complete Edition",
+"id": "0100A0800E9C4000",
+"update": "4.04b (v458752)",
+"status": "Profile present, not verified on a phone",
 "note": "",
 "switch2": false
 },
@@ -776,9 +1376,25 @@
 "switch2": false
 },
 {
+"name": "Minecraft Dungeons II",
+"id": "0100A7C01B792000",
+"update": "1.1.3.0 (v131072)",
+"status": "Profile present, not verified on a phone",
+"note": "",
+"switch2": false
+},
+{
 "name": "Absolum",
 "id": "0100A83022A22000",
 "update": "1.1.2 (v458752)",
+"status": "Profile present, not verified on a phone",
+"note": "",
+"switch2": false
+},
+{
+"name": "Kirby's Dream Buffet",
+"id": "0100A8E016236000",
+"update": "None (v0)",
 "status": "Profile present, not verified on a phone",
 "note": "",
 "switch2": false
@@ -789,6 +1405,22 @@
 "update": "1.2.0 (v131072)",
 "status": "Profile present, not verified on a phone",
 "note": "60 fps with 1.2.0",
+"switch2": false
+},
+{
+"name": "FINAL FANTASY VI",
+"id": "0100AA001415E000",
+"update": "1.2.1_5 (v458752)",
+"status": "Profile present, not verified on a phone",
+"note": "",
+"switch2": false
+},
+{
+"name": "FINAL FANTASY V",
+"id": "0100AA201415C000",
+"update": "1.2.0_5 (v393216)",
+"status": "Profile present, not verified on a phone",
+"note": "",
 "switch2": false
 },
 {
@@ -811,6 +1443,14 @@
 "name": "Batman: Arkham Knight",
 "id": "0100ACD0163D0000",
 "update": "1.0.5 (v327680)",
+"status": "Profile present, not verified on a phone",
+"note": "",
+"switch2": false
+},
+{
+"name": "BioShock Remastered",
+"id": "0100AD10102B2000",
+"update": "1.0.2 (v65536)",
 "status": "Profile present, not verified on a phone",
 "note": "",
 "switch2": false
@@ -888,9 +1528,25 @@
 "switch2": false
 },
 {
+"name": "Iconoclasts",
+"id": "0100BC60099FE000",
+"update": "1.15p (v65536)",
+"status": "Profile present, not verified on a phone",
+"note": "",
+"switch2": false
+},
+{
 "name": "Catherine: Full Body",
 "id": "0100BF00112C0000",
 "update": "1.0.1a (v131072)",
+"status": "Profile present, not verified on a phone",
+"note": "",
+"switch2": false
+},
+{
+"name": "Bloodstained: Ritual of the Night",
+"id": "0100BF500207C000",
+"update": "1.60 (v851968)",
 "status": "Profile present, not verified on a phone",
 "note": "",
 "switch2": false
@@ -912,11 +1568,35 @@
 "switch2": false
 },
 {
+"name": "Sid Meier's Civilization VII",
+"id": "0100C3601518C000",
+"update": "1.5.0.1 (v1638400)",
+"status": "Profile present, not verified on a phone",
+"note": "",
+"switch2": false
+},
+{
 "name": "EA SPORTS FC 27",
 "id": "0100C49025D3E000",
 "update": "1.8d.310c (v393216)",
 "status": "Profile present, not verified on a phone",
 "note": "60 fps with 1.8d.310c",
+"switch2": false
+},
+{
+"name": "Chained Echoes",
+"id": "0100C510166F0000",
+"update": "1.1.1 (v131072)",
+"status": "Profile present, not verified on a phone",
+"note": "",
+"switch2": false
+},
+{
+"name": "Mario Golf: Super Rush",
+"id": "0100C9C00E25C000",
+"update": "4.0.0 (v262144)",
+"status": "Profile present, not verified on a phone",
+"note": "",
 "switch2": false
 },
 {
@@ -928,11 +1608,35 @@
 "switch2": false
 },
 {
+"name": "Warhammer Survivors",
+"id": "0100CAA026246000",
+"update": "None (v0)",
+"status": "Profile present, not verified on a phone",
+"note": "",
+"switch2": false
+},
+{
 "name": "TRIANGLE STRATEGY",
 "id": "0100CC80140F8000",
 "update": "1.1.1 (v262144)",
 "status": "Profile present, not verified on a phone",
 "note": "60 fps with 1.1.1",
+"switch2": false
+},
+{
+"name": "ENDER LILIES: Quietus of the Knights",
+"id": "0100CCF012E9A000",
+"update": "1.1.5c (v458752)",
+"status": "Profile present, not verified on a phone",
+"note": "",
+"switch2": false
+},
+{
+"name": "Twelve Minutes",
+"id": "0100CD701434C000",
+"update": "None (v0)",
+"status": "Profile present, not verified on a phone",
+"note": "",
 "switch2": false
 },
 {
@@ -952,9 +1656,65 @@
 "switch2": false
 },
 {
+"name": "Bayonetta Origins: Cereza and the Lost Demon",
+"id": "0100CF5010FEC000",
+"update": "None (v0)",
+"status": "Profile present, not verified on a phone",
+"note": "",
+"switch2": false
+},
+{
+"name": "XCOM 2 Collection",
+"id": "0100D0B00FB74000",
+"update": "1.0.3 (v131072)",
+"status": "Profile present, not verified on a phone",
+"note": "",
+"switch2": false
+},
+{
+"name": "NARUTO X BORUTO Ultimate Ninja STORM CONNECTIONS",
+"id": "0100D2D0190A4000",
+"update": "1.7.1 (v720896)",
+"status": "Profile present, not verified on a phone",
+"note": "",
+"switch2": false
+},
+{
+"name": "Farming Simulator 26: Nintendo Switch Edition",
+"id": "0100D440269E8000",
+"update": "1.0.1.0 (v65536)",
+"status": "Profile present, not verified on a phone",
+"note": "",
+"switch2": false
+},
+{
+"name": "Metro 2033 Redux",
+"id": "0100D4900E82C000",
+"update": "None (v0)",
+"status": "Profile present, not verified on a phone",
+"note": "",
+"switch2": false
+},
+{
+"name": "Sam & Max: The Devil's Playhouse",
+"id": "0100D5501857E000",
+"update": "1.8.0 (v524288)",
+"status": "Profile present, not verified on a phone",
+"note": "",
+"switch2": false
+},
+{
 "name": "Silver Pines",
 "id": "0100D5B026844000",
 "update": "None (v0)",
+"status": "Profile present, not verified on a phone",
+"note": "",
+"switch2": false
+},
+{
+"name": "Minecraft for Nintendo Switch",
+"id": "0100D71004694000",
+"update": "1.26.62 (v10747904)",
 "status": "Profile present, not verified on a phone",
 "note": "",
 "switch2": false
@@ -968,8 +1728,32 @@
 "switch2": false
 },
 {
+"name": "Re:ZERO -Starting Life in Another World- The Prophecy of the Throne",
+"id": "0100D800117F4000",
+"update": "1.0.2 (v131072)",
+"status": "Profile present, not verified on a phone",
+"note": "",
+"switch2": false
+},
+{
 "name": "Rhythm Heaven Groove",
 "id": "0100D9F01D474000",
+"update": "None (v0)",
+"status": "Profile present, not verified on a phone",
+"note": "",
+"switch2": false
+},
+{
+"name": "TUNIC",
+"id": "0100DA801624E000",
+"update": "1.0.3 (v196608)",
+"status": "Profile present, not verified on a phone",
+"note": "",
+"switch2": false
+},
+{
+"name": "Burnout Paradise Remastered",
+"id": "0100DBF01000A000",
 "update": "None (v0)",
 "status": "Profile present, not verified on a phone",
 "note": "",
@@ -1008,6 +1792,22 @@
 "switch2": false
 },
 {
+"name": "Réussir : Code de la route",
+"id": "0100EA300DE6E000",
+"update": "1.0.1 (v65536)",
+"status": "Profile present, not verified on a phone",
+"note": "",
+"switch2": false
+},
+{
+"name": "FINAL FANTASY XII THE ZODIAC AGE",
+"id": "0100EB100AB42000",
+"update": "1.1.0 (v65536)",
+"status": "Profile present, not verified on a phone",
+"note": "",
+"switch2": false
+},
+{
 "name": "Streets of Rage 4",
 "id": "0100EC9010258000",
 "update": "1.0.9 (v458752)",
@@ -1021,6 +1821,38 @@
 "update": "1.0.1 (v65536)",
 "status": "Profile present, not verified on a phone",
 "note": "60 fps with 1.0.1",
+"switch2": false
+},
+{
+"name": "STORY OF SEASONS: Friends of Mineral Town",
+"id": "0100ED400EEC2000",
+"update": "1.0.5 (v327680)",
+"status": "Profile present, not verified on a phone",
+"note": "",
+"switch2": false
+},
+{
+"name": "ROMANCE OF THE THREE KINGDOMS XIV: Diplomacy and Strategy Expansion Pack",
+"id": "0100ED7012DB2000",
+"update": "1.0.10 (v458752)",
+"status": "Profile present, not verified on a phone",
+"note": "",
+"switch2": false
+},
+{
+"name": "Mortal Kombat 11",
+"id": "0100F2200C984000",
+"update": "1.0.26 (v1703936)",
+"status": "Profile present, not verified on a phone",
+"note": "",
+"switch2": false
+},
+{
+"name": "Overcooked! All You Can Eat",
+"id": "0100F28011892000",
+"update": "1.0.12 (v786432)",
+"status": "Profile present, not verified on a phone",
+"note": "",
 "switch2": false
 },
 {
@@ -1048,9 +1880,25 @@
 "switch2": false
 },
 {
+"name": "ESP Ra.De. Ψ",
+"id": "0100F9600E746000",
+"update": "1.4.1 (v327680)",
+"status": "Profile present, not verified on a phone",
+"note": "",
+"switch2": false
+},
+{
 "name": "Super Mario Galaxy 2",
 "id": "0100FD8022DAA000",
 "update": "1.4.0 (v393216)",
+"status": "Profile present, not verified on a phone",
+"note": "",
+"switch2": false
+},
+{
+"name": "Teenage Mutant Ninja Turtles: Shredder's Revenge",
+"id": "0100FE701475A000",
+"update": "1.0.9 (v589824)",
 "status": "Profile present, not verified on a phone",
 "note": "",
 "switch2": false
@@ -1062,6 +1910,36 @@
 "status": "Profile present, not verified on a phone",
 "note": "",
 "switch2": false
+},
+{
+"name": "Super Mario Bros. Wonder – Nintendo Switch 2 Edition + Meetup in Bellabel Park",
+"id": "040015100B514001",
+"update": "1.2.1 (v0)",
+"status": "Profile present, not verified on a phone",
+"note": "",
+"switch2": true,
+"upstream": "Switch 2 program (1.2.1, NUP) packed alongside Program 0 RomFS and upgrade add-on on Mac",
+"fork": "Not tried"
+},
+{
+"name": "Yoshi and the Mysterious Book",
+"id": "0400245021D2C000",
+"update": "1.0.2 (v131072)",
+"status": "Profile present, not verified on a phone",
+"note": "Switch 2, Mac only",
+"switch2": true,
+"upstream": "Plays on the Mac (update v131072 / 1.0.2), 60 fps in the first habitat. Mac only so far",
+"fork": "Not tried"
+},
+{
+"name": "Orbitals",
+"id": "040032B023CA4000",
+"update": "1.1.2.0 (v327680)",
+"status": "Profile present, not verified on a phone",
+"note": "",
+"switch2": true,
+"upstream": "Plays on the Mac (update v327680 / 1.1.2.0), two-player local co-op through the opening and first area. Mac only so far",
+"fork": "Not tried"
 },
 {
 "name": "Splatoon Raiders",
@@ -1084,6 +1962,26 @@
 "fork": "Not tried"
 },
 {
+"name": "Fast Fusion",
+"id": "040041E0212AE000",
+"update": "v262144",
+"status": "Profile present, not verified on a phone",
+"note": "",
+"switch2": true,
+"upstream": "Plays on the Mac (update v262144, NUP), through Championship menus and the first race with sound. Mac only so far",
+"fork": "Not tried"
+},
+{
+"name": "Xenoblade Chronicles X: Definitive Edition – Nintendo Switch 2 Edition",
+"id": "0400453019AA8001",
+"update": "2.0.0 (v0)",
+"status": "Profile present, not verified on a phone",
+"note": "",
+"switch2": true,
+"upstream": "Mac profile (2.0.0, NUP). Its 60 GiB address request exceeds current iOS limits, Mac only so far",
+"fork": "Not tried"
+},
+{
 "name": "The Legend of Zelda: Ocarina of Time",
 "id": "0400486024DEC000",
 "update": "v131072",
@@ -1092,6 +1990,26 @@
 "switch2": true,
 "upstream": "Plays on the Mac through the title, the opening and Kokiri Forest (update v131072), about 59 fps. Mac only so far",
 "fork": "Built from the command line and played on a Mac through the ending: 462,601 frames in 2 h 41 min up to inside Ganon's Castle, then 584,242 frames in 4 h 39 min from there to the staff roll, frame time p50 16.68 ms, no crash. Host `92aa1222`, 240 commits behind `main`, so what comes after that point is not covered"
+},
+{
+"name": "Resident Evil 4",
+"id": "0400569027BF4000",
+"update": "v131072",
+"status": "Profile present, not verified on a phone",
+"note": "",
+"switch2": true,
+"upstream": "Plays on the Mac (update v131072), 60 fps at the title and on the forest path. Mac only so far",
+"fork": "Not tried"
+},
+{
+"name": "Nintendo Switch 2 Welcome Tour",
+"id": "040057C02159A000",
+"update": "v262144",
+"status": "Profile present, not verified on a phone",
+"note": "",
+"switch2": true,
+"upstream": "Mac bring-up (update v262144, NUP), opening cinematic through Area A movement. Mac only so far",
+"fork": "Not tried"
 },
 {
 "name": "Donkey Kong Bananza",
@@ -1104,6 +2022,16 @@
 "fork": "Built and played through the launcher on a Mac, an iPhone and an iPad, with no problems on the Mac and the iPhone and almost none on the iPad. Before that, played once on an iPhone 17 Pro Max with iOS 27.0.1, built from the command line (#445)"
 },
 {
+"name": "Kirby Air Riders",
+"id": "040077201BE50000",
+"update": "1.3.3 (v458752)",
+"status": "Profile present, not verified on a phone",
+"note": "Switch 2, Mac only, from a NUP",
+"switch2": true,
+"upstream": "Plays on the Mac (update v458752 / 1.3.3, NUP). Mac only so far",
+"fork": "Not tried"
+},
+{
 "name": "Fire Emblem Fortune's Weave",
 "id": "04007EF01F8AE000",
 "update": "v131072",
@@ -1112,6 +2040,26 @@
 "switch2": true,
 "upstream": "Plays on the Mac (v131072), 60 fps. No IPA built",
 "fork": "Verified on an iPhone 18 Pro Max at 60 fps (v131072, single-game app with increased-memory-limit, #1143). CPU 1.51 W, 2.1 GB resident memory, 0 dropped frames"
+},
+{
+"name": "Nintendo Switch Sports Resort",
+"id": "04008E001F098000",
+"update": "v65536",
+"status": "Profile present, not verified on a phone",
+"note": "",
+"switch2": true,
+"upstream": "Runs on the Mac (update v65536), through menus into a Tennis doubles match at 60 fps. Mac only so far",
+"fork": "Not tried"
+},
+{
+"name": "Sonic Frontiers Definitive Edition",
+"id": "0400921025B32000",
+"update": "1.0.0 (v65536)",
+"status": "Profile present, not verified on a phone",
+"note": "",
+"switch2": true,
+"upstream": "Runs on the Mac (update v65536 / 1.0.0), opening verified with scripted input. Mac only so far",
+"fork": "Not tried"
 },
 {
 "name": "Pokémon Pokopia",
@@ -1134,6 +2082,16 @@
 "fork": "Not tried"
 },
 {
+"name": "PRAGMATA",
+"id": "0400C76024710000",
+"update": "v196608",
+"status": "Profile present, not verified on a phone",
+"note": "",
+"switch2": true,
+"upstream": "Runs on the Mac (update v196608), reaches the title and a new game on Mac. Mac only so far",
+"fork": "Not tried"
+},
+{
 "name": "Mario Tennis Fever",
 "id": "0400D4201C6EA000",
 "update": "v327680",
@@ -1141,6 +2099,36 @@
 "note": "Switch 2, Mac only, from a dump",
 "switch2": true,
 "upstream": "Plays on the Mac (update v327680), 60 fps. No IPA built",
+"fork": "Not tried"
+},
+{
+"name": "Star Fox",
+"id": "0400E88025B1A000",
+"update": "v131072",
+"status": "Profile present, not verified on a phone",
+"note": "Switch 2, Mac only, from a NUP",
+"switch2": true,
+"upstream": "Plays on the Mac (update v131072, NUP), through the title and tutorial. Mac only so far",
+"fork": "Not tried"
+},
+{
+"name": "Xenoblade Chronicles 2 – Nintendo Switch 2 Edition",
+"id": "0400E95004038001",
+"update": "3.0.1 (v0)",
+"status": "Profile present, not verified on a phone",
+"note": "",
+"switch2": true,
+"upstream": "Mac opening tested from a fresh save (3.0.1, NUP). Mac only so far",
+"fork": "Not tried"
+},
+{
+"name": "Xenoblade Chronicles: Definitive Edition – Nintendo Switch 2 Edition",
+"id": "0400FF500E34A001",
+"update": "2.0.0 (v0)",
+"status": "Profile present, not verified on a phone",
+"note": "",
+"switch2": true,
+"upstream": "Mac gameplay tested (2.0.0, NUP), title screen, New Game and opening battle at 60 fps. Mac only so far",
 "fork": "Not tried"
 }
 ]
