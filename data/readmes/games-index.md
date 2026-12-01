@@ -176,6 +176,7 @@ One row per profile. Entries marked provisional have a successful Mac playtest. 
 | [Grand Theft Auto: Vice City – The Definitive Edition](0100182014022000/README.md) | `0100182014022000` | 1.0.8 (Mac tested) | 10.4.1 | Unreal Engine 4.26, NintendoSDK_movie | NVN | [60 fps target](0100182014022000/README.md#frame-rate) |
 | [Graveyard Keeper](0100B6800B5C8000/README.md) | `0100B6800B5C8000` | 1.0.0.4633 | 7.3.2 | Unity 2018.3.6f1 IL2CPP, FMOD, NintendoSDK_movie | NVN | [60 fps target](0100B6800B5C8000/README.md#frame-rate) |
 | [Graveyard Keeper 2](0100005027A18000/README.md) | `0100005027A18000` | 1.0.5 | 21.4.4 | Unity 6000.3.9f1 IL2CPP, FMOD, NintendoSDK_movie | NVN | [60 fps target](0100005027A18000/README.md#frame-rate) |
+| [Green Hell](0100453012FEA000/README.md) | `0100453012FEA000` | 1.0 (base, Mac tested) | 10.4.1 | Unity 2019.4.4f1 IL2CPP, FMOD | NVN | [60 fps target](0100453012FEA000/README.md#frame-rate) |
 | [GRIME](0100F300169B6000/README.md) | `0100F300169B6000` | 1.3.9 (Mac tested) | 16.2.6 | Unity 2021.3.30f1 IL2CPP, FMOD, NintendoSDK_movie | NVN | [60 fps target](0100F300169B6000/README.md#frame-rate) |
 | [GRIME II](010003402954C000/README.md) | `010003402954C000` | 1.3.19000 (Mac tested) | 21.4.4 | Unity 6000.3.13f1 IL2CPP, FMOD, NintendoSDK_movie | NVN | [60 fps target](010003402954C000/README.md#frame-rate) |
 | [Guacamelee! 2](01007E100456C000/README.md) | `01007E100456C000` | 1.0.4 (provisional Mac profile) | 5.3.0 | DrinkBox Studios' engine, FMOD | NVN | — |
@@ -322,7 +323,7 @@ One row per profile. Entries marked provisional have a successful Mac playtest. 
 | [SONIC FORCES (01001270012B6000)](01001270012B6000/README.md) | `01001270012B6000` | 1.1.0 (Mac boot only) | 1.5.0 | Hedgehog Engine 2, Havok, CRIWARE | NVN | [60 fps target](01001270012B6000/README.md#frame-rate) |
 | [Sonic Frontiers](01004AD014BF0000/README.md) | `01004AD014BF0000` | 1.4.1 | 13.3.2 | Hedgehog Engine 2, CRIWARE | NVN | [60 fps target](01004AD014BF0000/README.md#frame-rate) |
 | [Sonic Frontiers Definitive Edition](0400921025B32000/README.md) | `0400921025B32000` | v65536 (Switch 2) | 21.4.1 (Ounce) | Hedgehog Engine 2, CRIWARE | NVN2 | — |
-| [Sonic Racing: CrossWorlds](01006E001823C000/README.md) | `01006E001823C000` | 1.41 | 18.3.1 | Unreal Engine 5, CRIWARE | NVN | — |
+| [Sonic Racing: CrossWorlds](01006E001823C000/README.md) | `01006E001823C000` | 1.41 | 18.3.1 | Unreal Engine 5, CRIWARE | NVN | [60 fps in one-player races](01006E001823C000/README.md#frame-rate) |
 | [Sonic Superstars](01008F701C074000/README.md) | `01008F701C074000` | 1.1.8 | 16.2.0 | Unity 2021.3.25f1 IL2CPP, CRIWARE, FMOD | NVN | — |
 | [SONIC X SHADOW GENERATIONS](01005EA01C0FC000/README.md) | `01005EA01C0FC000` | v131072 (Shadow 1.10, Sonic 1.01) | 17.5.3 | Hedgehog Engine 2 / Hedgehog Engine, CRIWARE | NVN | 60 fps target ([Shadow](01005EA01C0FC000/README.md#frame-rate), [Sonic](01005EA01C0FC001/README.md#frame-rate)) |
 | [South Park: The Fractured But Whole](01008F2005154000/README.md) | `01008F2005154000` | 1.05 | 3.5.1 | Ubisoft Snowdrop | NVN | 60 fps target |
@@ -394,6 +395,7 @@ One row per profile. Entries marked provisional have a successful Mac playtest. 
 | [TUNIC](0100DA801624E000/README.md) | `0100DA801624E000` | 1.0.3 | 14.3.0 | Unity 2020.3.36f1 IL2CPP, FMOD | NVN | 60 fps target |
 | [Twelve Minutes](0100CD701434C000/README.md) | `0100CD701434C000` | 1.0.1 (base) | 12.3.7 | Unity 2019.4.31f1 IL2CPP, FMOD | NVN | — |
 | [ULTRA STREET FIGHTER II: The Final Challengers](01007330027EE000/README.md) | `01007330027EE000` | 1.1.1 | 1.3.1 | Capcom's MT Framework | NVN | — |
+| [Uncharted Waters IV with Power-Up Kit HD Version](0100F0E0136BE000/README.md) | `0100F0E0136BE000` | 1.0.2 (Mac boot only) | 10.4.1 | Koei Tecmo's KTGL, KTSL2 | NVN | — |
 | [Unicorn Overlord](010069401ADB8000/README.md) | `010069401ADB8000` | 1.05 | 16.2.4 | Vanillaware's engine | NVN | — |
 | [Unicorn Overlord, Asian release](010054B01AD92000/README.md) | `010054B01AD92000` | 1.05 | 16.2.4 | Vanillaware's engine | NVN | — |
 | [UnMetal](01008F4014A74000/README.md) | `01008F4014A74000` | 1.2.0 | 14.3.0 | Unepic Fran's own engine (`arcadix`) | OpenGL | — |
@@ -402,6 +404,7 @@ One row per profile. Entries marked provisional have a successful Mac playtest. 
 | [WarioWare: Get It Together!](0100563010E0C000/README.md) | `0100563010E0C000` | 1.0.0 (provisional Mac profile) | 10.4.1 | NintendoWare Bezel Engine | NVN | 60 fps target |
 | [WarioWare: Move It!](010045B018EC2000/README.md) | `010045B018EC2000` | 1.0.0 (Mac Story setup verified) | 14.3.0 | NintendoWare Bezel Engine 1.58.0 | NVN | 60 fps at title |
 | [Well Dweller](0100217023F6C000/README.md) | `0100217023F6C000` | 1.0.0 | 22.2.0 | GameMaker Studio 2 (its runner) | OpenGL | — |
+| [Wingspan](0100E05011350000/README.md) | `0100E05011350000` | 1.7.723 (Mac tested) | 20.5.15 | Unity 6000.0.58f2 IL2CPP, FMOD | NVN | — |
 | [WRC Generations - The FIA WRC Official Game](0100041018810000/README.md) | `0100041018810000` | 1.2.2 (Mac rally verified) | 13.3.0 | KT Engine, FMOD | NVN | 60 fps target |
 | [XCOM 2 Collection](0100D0B00FB74000/README.md) | `0100D0B00FB74000` | 1.0.3 (`v131072`) | 9.3.1 | Unreal Engine 3, Wwise | NVN | Mac |
 | [Xenoblade Chronicles: Definitive Edition](0100FF500E34A000/README.md) | `0100FF500E34A000` | 1.1.2 | 9.3.1 | Monolith's engine | NVN | — |
