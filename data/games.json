@@ -1989,7 +1989,7 @@
 "note": "Switch 2, Mac only, from a NUP",
 "switch2": true,
 "upstream": "Plays on the Mac through the title, the opening and Kokiri Forest (update v131072), about 59 fps. Mac only so far",
-"fork": "Built from the command line and played on a Mac through the ending: 462,601 frames in 2 h 41 min up to inside Ganon's Castle, then 584,242 frames in 4 h 39 min from there to the staff roll, frame time p50 16.68 ms, no crash. Host `92aa1222`, 240 commits behind `main`, so what comes after that point is not covered"
+"fork": "Built from the command line and played on a Mac from the start through the ending; the save file's own clock reads 26.6 h. Only the last two sessions are logged end to end: 462,601 frames in 2 h 41 min up to inside Ganon's Castle, then 584,242 frames in 4 h 39 min from there to the staff roll, frame time p50 16.68 ms, no crash. Host `92aa1222`, 240 commits behind `main`, so what comes after that point is not covered"
 },
 {
 "name": "Resident Evil 4",
