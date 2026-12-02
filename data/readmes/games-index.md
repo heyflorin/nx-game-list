@@ -86,6 +86,7 @@ Run `python3 dm/tools/docs_games.py` after changing `fps_target` or `fps_max` or
 | [Big Brain Academy: Brain vs. Brain](0100620012D6E000/README.md) | `0100620012D6E000` | 1.2.0 | 11.4.3 | NintendoWare Bezel Engine 1.56 | NVN | — |
 | [BioShock Remastered](0100AD10102B2000/README.md) | `0100AD10102B2000` | 1.0.2 (provisional Mac profile) | 9.3.1 | Unreal Engine 3 (Blind Squirrel), Scaleform, Bink | NVN | [60 fps target](0100AD10102B2000/README.md#frame-rate) |
 | [BioShock 2 Remastered](01002620102C6000/README.md) | `01002620102C6000` | 1.0.2 (provisional Mac profile) | 9.3.1 | Unreal Engine 3 (Blind Squirrel), Scaleform, Bink | NVN | [60 fps target](01002620102C6000/README.md#frame-rate) |
+| [BioShock Infinite: The Complete Edition](0100D560102C8000/README.md) | `0100D560102C8000` | 1.0.2 (provisional Mac profile) | 9.3.1 | Unreal Engine 3 (Blind Squirrel), Wwise, Bink | NVN | [60 fps target](0100D560102C8000/README.md#frame-rate) |
 | [Blasphemous](0100698009C6E000/README.md) | `0100698009C6E000` | 1.0.8 | 8.3.1 | Unity 2017.4.28f1 IL2CPP, FMOD | NVN | — |
 | [Blasphemous 2](010040801A4C8000/README.md) | `010040801A4C8000` | 1.0.8 | 15.3.2 | Unity 2021.3.20f1 IL2CPP, FMOD | NVN | — |
 | [Bloodstained: Curse of the Moon](01004B800AF5A000/README.md) | `01004B800AF5A000` | 1.1.1 | 4.5.0 | Inti Creates' engine | NVN | — |
@@ -125,7 +126,7 @@ Run `python3 dm/tools/docs_games.py` after changing `fps_target` or `fps_max` or
 | [Danganronpa S: Ultimate Summer Camp](0100DF3014170000/README.md) | `0100DF3014170000` | 1.0.3 (provisional Mac profile) | 10.4.1 | Unity 2020.1.17f1 IL2CPP, FMOD | NVN | — |
 | [Danganronpa V3: Killing Harmony Anniversary Edition](010063F014176000/README.md) | `010063F014176000` | 1.0.2 (provisional Mac profile) | 10.4.1 | Unity 2020.1.17f1 IL2CPP, FMOD | NVN | [60 fps target](010063F014176000/README.md#frame-rate) |
 | [DARK SOULS: REMASTERED](01004AB00A260000/README.md) | `01004AB00A260000` | 1.0.3 | 4.5.0 | FromSoftware's engine | NVN | <!-- frame-rate-note --> [60 fps mode](01004AB00A260000/README.md#frame-rate) |
-| [DAVE THE DIVER](010097F018538000/README.md) | `010097F018538000` | 1.0.6.1267 | 20.5.29 | Unity 6000.0.52f1 IL2CPP, FMOD | NVN | — |
+| [DAVE THE DIVER](010097F018538000/README.md) | `010097F018538000` | 1.0.6.1267 | 20.5.29 | Unity 6000.0.52f1 IL2CPP, FMOD | NVN | [60 fps target](010097F018538000/README.md#frame-rate) |
 | [Dead Cells](0100646009FBE000/README.md) | `0100646009FBE000` | 1.25.0 | 13.3.5 | Heaps / HashLink (HL/C) | NVN | — |
 | [Demon Slayer -Kimetsu no Yaiba- The Hinokami Chronicles 2](0100AD80208A8000/README.md) | `0100AD80208A8000` | 2.01 | 20.5.17 | Unreal Engine 5, CRIWARE | NVN | [60 fps target](0100AD80208A8000/README.md#frame-rate) |
 | [Devil May Cry 3 Special Edition](01007B600D5BC000/README.md) | `01007B600D5BC000` | 1.0.1 | 8.2.0 | Capcom's DMC3 engine, FMOD | NVN | — |
@@ -144,7 +145,7 @@ Run `python3 dm/tools/docs_games.py` after changing `fps_target` or `fps_max` or
 | [DRAGON BALL FighterZ](0100A250097F0000/README.md) | `0100A250097F0000` | 01.50 | 4.5.0 | Unreal Engine 4.19.1 | NVN | — |
 | [DRAGON BALL XENOVERSE 2 FOR NINTENDO SWITCH](010078D000F88000/README.md) | `010078D000F88000` | 1.26.01 | 10.4.1 | Dimps' engine, Havok, CRIWARE | NVN | <!-- frame-rate-note --> [60 fps in the opening story and Conton City](010078D000F88000/README.md#frame-rate) |
 | [DRAGON BALL: Sparking! ZERO](010035F022078000/README.md) | `010035F022078000` | 2.0.76 | 14.3.0 | Unreal Engine 5.1.1, CRIWARE | NVN | 60 fps target, [120 fps option](010035F022078000/README.md#frame-rate) |
-| [DRAGON BALL Z: KAKAROT + A NEW POWER AWAKENS SET](010051C0134F8000/README.md) | `010051C0134F8000` | 1.70 | 9.3.1 | Unreal Engine 4.24, CRIWARE | NVN | — |
+| [DRAGON BALL Z: KAKAROT + A NEW POWER AWAKENS SET](010051C0134F8000/README.md) | `010051C0134F8000` | 1.70 | 9.3.1 | Unreal Engine 4.24, CRIWARE | NVN | [60 fps target](010051C0134F8000/README.md#frame-rate) |
 | [DRAGON QUEST BUILDERS 2](010042000A986000/README.md) | `010042000A986000` | 1.7.3d | 5.4.0 | Koei Tecmo's KTGL | NVN | — |
 | [DRAGON QUEST I & II HD-2D Remake](0100D7C01F254000/README.md) | `0100D7C01F254000` | 1.0.2 | 18.3.2 | Unreal Engine 4.27.2 | NVN | [60 fps target](0100D7C01F254000/README.md#frame-rate) |
 | [DRAGON QUEST III HD-2D Remake](01003E601E324000/README.md) | `01003E601E324000` | 1.1.2 | 16.2.6 | Unreal Engine 4.27 | NVN | [60 fps target](01003E601E324000/README.md#frame-rate) |
