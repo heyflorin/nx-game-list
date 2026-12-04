@@ -61,7 +61,7 @@ Run `python3 dm/tools/docs_games.py` after changing `fps_target`, `fps_max`, `pr
 | [Alien: Isolation](010075D00E8BA000/README.md) | `010075D00E8BA000` | 1.1.5_64113 | 8.2.0 | Creative Assembly's Cathode, Havok, Wwise | NVN | [60 fps target](010075D00E8BA000/README.md#frame-rate) |
 | [ANIMAL WELL](010020D01AD24000/README.md) | `010020D01AD24000` | 1.0.10 | 20.5.7 | its own (not named) | NVN | — |
 | [Animal Crossing: New Horizons](01006F8002326000/README.md) | `01006F8002326000` | 3.0.3 | 20.5.4 | Nintendo EPD (sead / agl / gsys) | NVN | — |
-| [Another Crab's Treasure](0100A21017C42000/README.md) | `0100A21017C42000` | 2.0.001.6 | 16.2.4 | Unity 2020.3.48f1 IL2CPP, FMOD | NVN | — |
+| [Another Crab's Treasure](0100A21017C42000/README.md) | `0100A21017C42000` | 2.0.001.6 | 16.2.4 | Unity 2020.3.48f1 IL2CPP, FMOD | NVN | [60 fps target](0100A21017C42000/README.md#frame-rate) |
 | [Aokana - Four Rhythms Across the Blue](0100990011866000/README.md) | `0100990011866000` | 1.01 | 9.4.1 | Unity 2018.4.22f1 IL2CPP, FMOD | NVN | — |
 | [Apollo Justice: Ace Attorney Trilogy](010020D01B890000/README.md) | `010020D01B890000` | 1.0.1 | 15.3.2 | Capcom's RE Engine, Havok, Wwise | NVN | [60 fps target](010020D01B890000/README.md#frame-rate) |
 | [Assassin's Creed III Remastered](01007F600B134000/README.md) | `01007F600B134000` | 1.0.0 (provisional Mac profile) | 5.4.0 | Ubisoft Scimitar / Anvil | NVN | [60 fps target](01007F600B134000/README.md#frame-rate) |
@@ -199,6 +199,7 @@ Run `python3 dm/tools/docs_games.py` after changing `fps_target`, `fps_max`, `pr
 | [Hogwarts Legacy](0100F7E00C70E000/README.md) | `0100F7E00C70E000` | 1.0.5 | 17.5.4 | Unreal Engine 4.27, Wwise, Bink | NVN | [60 fps target](0100F7E00C70E000/README.md#frame-rate) |
 | [Hollow Knight](0100633007D48000/README.md) | `0100633007D48000` | 1.5.12620 | 20.5.21 | Unity 6000.0.61f1 IL2CPP, FMOD | NVN | 60 fps target, [120 fps option](0100633007D48000/README.md#frame-rate) |
 | [Hollow Knight: Silksong](010013C00E930000/README.md) | `010013C00E930000` | 1.0.30000 | 20.5.8 | Unity 6000.0.50f1 IL2CPP | NVN | 60 fps target, [120 fps option](010013C00E930000/README.md#frame-rate) |
+| [Horizon Chase 2](0100001019F6E000/README.md) | `0100001019F6E000` | 1.6.9 (Mac opening race verified) | 14.3.1 | Unreal Engine 4.27, FMOD | NVN | — |
 | [Hyrule Warriors: Age of Calamity](01002B00111A2000/README.md) | `01002B00111A2000` | 1.3.0 | 9.6.0 | Koei Tecmo's KTGL | NVN | [60 fps target](01002B00111A2000/README.md#frame-rate) |
 | [Hyrule Warriors: Age of Imprisonment](04003F40232DE000/README.md) | `04003F40232DE000` | v196608 (Switch 2) | 20.5.15 (Ounce) | Koei Tecmo's KTGL | NVN2 | — |
 | [Hyrule Warriors: Definitive Edition](0100AE00096EA000/README.md) | `0100AE00096EA000` | 1.0.1 | 3.5.1 | Koei Tecmo's KTGL | NVN | — |
@@ -243,6 +244,7 @@ Run `python3 dm/tools/docs_games.py` after changing `fps_target`, `fps_max`, `pr
 | [Minecraft Legends](01007C6012CC8000/README.md) | `01007C6012CC8000` | 1.18.19068.0 (Mac campaign intro checked) | 14.3.0 | RenderDragon, FMOD, Bink 2 | NVN | — |
 | [Minecraft: Nintendo Switch Edition](01006BD001E06000/README.md) | `01006BD001E06000` | 1.0.17 | 4.4.1 | 4J Studios' engine | NVN | — |
 | [Mini Motorways](01000D3015088000/README.md) | `01000D3015088000` | 1.22 | 19.3.14 | Unity 2022.3.62f2 IL2CPP, FMOD | NVN | — |
+| [MIO: Memories in Orbit](01000A001E978000/README.md) | `01000A001E978000` | 1.2.0.0 (Mac opening checked) | 20.5.17 | Douze Dixièmes’ Tonic, FMOD | NVN | — |
 | [Monster Boy and the Cursed Kingdom](01006F7001D10000/README.md) | `01006F7001D10000` | 1.0.5 | 8.3.1 | Game Atelier's engine, NintendoSDK_movie | NVN | — |
 | [Monster Hunter Rise](0100B04011742000/README.md) | `0100B04011742000` | 16.0.2 | 11.4.3 | Capcom's RE Engine | NVN | [60 fps target](0100B04011742000/README.md#frame-rate) |
 | [Monster Train 2](010051701FB46000/README.md) | `010051701FB46000` | 1.1.1 | 18.3.5 | Unity 2022.3.54f1 IL2CPP | NVN | <!-- frame-rate-note --> [60 fps mode](010051701FB46000/README.md#frame-rate) |
@@ -402,6 +404,7 @@ Run `python3 dm/tools/docs_games.py` after changing `fps_target`, `fps_max`, `pr
 | [Super Mario Party](010036B0034E4000/README.md) | `010036B0034E4000` | 1.1.0 | 9.4.0 | NintendoWare Bezel Engine 1.21.1 | NVN | — |
 | [Super Mario Party Jamboree](0100965017338000/README.md) | `0100965017338000` | 2.3.0 | 17.5.9 | NintendoWare Bezel Engine 2.9 | NVN | — |
 | [Super Mario RPG](0100BC0018138000/README.md) | `0100BC0018138000` | 1.0.1 | 14.3.1 | Unity 2021.3.15f1 IL2CPP, CRIWARE | NVN | — |
+| [Super Monkey Ball Banana Mania](010001701248C000/README.md) | `010001701248C000` | 1.0.4 | 10.4.1 | Unity 2020.2.7f1 IL2CPP, CRIWARE, FMOD | NVN | — |
 | [Super Monkey Ball Banana Rumble](010031F019294000/README.md) | `010031F019294000` | 2.20 | 17.5.8 | Unity 2022.3.30f1 IL2CPP, CRIWARE, FMOD | NVN | — |
 | [Super Nintendo Entertainment System – Nintendo Classics](01008D300C50C000/README.md) | `01008D300C50C000` | 6.0.0 | 20.5.21 | Nintendo's own SNES emulator (Lua UI) | NVN | — |
 | [SUPER ROBOT WARS Y](010063301BD50000/README.md) | `010063301BD50000` | 1.4.1 | 18.3.5 | Unity 2022.3.44f1 IL2CPP, CRIWARE | NVN | — |
