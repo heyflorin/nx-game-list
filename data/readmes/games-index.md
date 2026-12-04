@@ -345,6 +345,7 @@ Run `python3 dm/tools/docs_games.py` after changing `fps_target`, `fps_max`, `pr
 | [Sifu](01007B5017A12000/README.md) | `01007B5017A12000` | v393216 (provisional Mac profile) | 13.3.2 | Unreal Engine 4.26.2, Wwise | NVN | [60 fps target](01007B5017A12000/README.md#frame-rate) |
 | [Silver Pines](0100D5B026844000/README.md) | `0100D5B026844000` | 1.0.0 (base) | 21.4.7 | Unity 6000.3.15f1 IL2CPP | NVN | — |
 | [Slay the Spire](010026300BA4A000/README.md) | `010026300BA4A000` | 1.0 (base) | 7.3.2 | libGDX on MonoGame.Switch (BRUTE) | OpenGL | — |
+| [SnowRunner](0100FBD013AB6000/README.md) | `0100FBD013AB6000` | 1.0.42 (Mac opening verified) | 10.4.1 | Saber Interactive's engine, Havok | NVN | [60 fps target](0100FBD013AB6000/README.md#frame-rate) |
 | [SONIC FORCES](0100111004460000/README.md) | `0100111004460000` | 1.1.0 | 1.5.0 | Hedgehog Engine 2, Havok, CRIWARE | NVN | <!-- frame-rate-note --> [60 fps target](0100111004460000/README.md#frame-rate) |
 | [SONIC FORCES (01001270012B6000)](01001270012B6000/README.md) | `01001270012B6000` | 1.1.0 (Mac boot only) | 1.5.0 | Hedgehog Engine 2, Havok, CRIWARE | NVN | <!-- frame-rate-note --> [60 fps target](01001270012B6000/README.md#frame-rate) |
 | [Sonic Frontiers](01004AD014BF0000/README.md) | `01004AD014BF0000` | 1.4.1 | 13.3.2 | Hedgehog Engine 2, CRIWARE | NVN | [60 fps target](01004AD014BF0000/README.md#frame-rate) |
@@ -359,6 +360,7 @@ Run `python3 dm/tools/docs_games.py` after changing `fps_target`, `fps_max`, `pr
 | [Splatoon 3](0100C2500FC20000/README.md) | `0100C2500FC20000` | 12.0.0 (provisional Mac profile) | 20.5.32 | Nintendo EPD (sead / agl / gsys), Pia / NPLN | NVN | — |
 | [SpongeBob SquarePants: Titans of the Tide](0100A0902789A000/README.md) | `0100A0902789A000` | 1.4.0 | 20.5.6 | Unreal Engine 5 | NVN | — |
 | [STEINS;GATE RE:BOOT](01008BC024FDE000/README.md) | `01008BC024FDE000` | 1.0.3 | 20.5.17 | M2's ADV engine | NVN | — |
+| [STAR OCEAN First Departure R](0100EBF00E702000/README.md) | `0100EBF00E702000` | 1.0.0 (Mac, opening) | 8.2.1 | Its own engine, CRIWARE | NVN | — |
 | [Star Ocean: The Second Story R](010065301A2E0000/README.md) | `010065301A2E0000` | 1.1.0 | 15.3.2 | Unity 2021.3.22f1 IL2CPP, CRIWARE, FMOD | NVN | [60 fps target](010065301A2E0000/README.md#frame-rate) |
 | [STAR WARS: Battlefront Classic Collection](010040701B948000/README.md) | `010040701B948000` | 1.0.4 (Mac, first-run screens) | 16.2.0 | REI renderer | Vulkan | — |
 | [Stardew Valley](0100E65002BB8000/README.md) | `0100E65002BB8000` | 1.6.15.13 | 20.5.27 | MonoGame (C# → C++ by BRUTE) | NVN | — |
