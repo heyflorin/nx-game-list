@@ -151,6 +151,7 @@ Run `python3 dm/tools/docs_games.py` after changing `fps_target`, `fps_max`, `pr
 | [DRAGON QUEST BUILDERS 2](010042000A986000/README.md) | `010042000A986000` | 1.7.3d | 5.4.0 | Koei Tecmo's KTGL | NVN | — |
 | [DRAGON QUEST I & II HD-2D Remake](0100D7C01F254000/README.md) | `0100D7C01F254000` | 1.0.2 | 18.3.2 | Unreal Engine 4.27.2 | NVN | [60 fps target](0100D7C01F254000/README.md#frame-rate) |
 | [DRAGON QUEST III HD-2D Remake](01003E601E324000/README.md) | `01003E601E324000` | 1.1.2 | 16.2.6 | Unreal Engine 4.27 | NVN | [60 fps target](01003E601E324000/README.md#frame-rate) |
+| [DRAGON QUEST MONSTERS: The Dark Prince](0100A77018EA0000/README.md) | `0100A77018EA0000` | 1.0.6 (Mac opening verified) | 13.3.5 | Unity 2020.3.32f1 IL2CPP, CRIWARE | NVN | [60 fps target](0100A77018EA0000/README.md#frame-rate) |
 | [DRAGON QUEST MONSTERS: The Withered World](01000F1021FB0000/README.md) | `01000F1021FB0000` | 1.0.1 (Mac opening verified) | 21.4.4 | Unreal Engine 5, CRIWARE | NVN | [60 fps target](01000F1021FB0000/README.md#frame-rate) |
 | [DRAGON QUEST VII Reimagined](0100A9D01C446000/README.md) | `0100A9D01C446000` | 1.2.0 | 19.3.1 | Unreal Engine 4.27 | NVN | [60 fps target](0100A9D01C446000/README.md#frame-rate) |
 | [DRAGON QUEST XI S: Echoes of an Elusive Age – Definitive Edition](01006C300E9F0000/README.md) | `01006C300E9F0000` | 1.0.4 | 7.3.2 | Unreal Engine 4.18 | NVN | [60 fps target](01006C300E9F0000/README.md#frame-rate) |
@@ -199,6 +200,7 @@ Run `python3 dm/tools/docs_games.py` after changing `fps_target`, `fps_max`, `pr
 | [Iconoclasts](0100BC60099FE000/README.md) | `0100BC60099FE000` | 1.15p | 5.3.0 | its own engine | NVN | — |
 | [Immortals Fenyx Rising](01004A600EC0A000/README.md) | `01004A600EC0A000` | 1.3.4 (Mac prologue verified) | 10.4.0 | Ubisoft Anvil, Havok, Wwise | NVN | [60 fps target](01004A600EC0A000/README.md#frame-rate) |
 | [It Takes Two](010092A0172E4000/README.md) | `010092A0172E4000` | 1.0.3 | 13.3.5 | Unreal Engine 4 (Hazelight, AngelScript), Wwise | NVN | [60 fps target](010092A0172E4000/README.md#frame-rate) |
+| [Kingdom Hearts HD 1.5 + 2.5 ReMIX](010090C022978000/README.md) | `010090C022978000` | 1.0.0 (Mac bring-up) | 20.5.24 | Square Enix's collection launcher and game engines | Vulkan | — |
 | [Kirby Air Riders](040077201BE50000/README.md) | `040077201BE50000` | v458752 (Switch 2) | 20.5.26 (Ounce) | Its own engine (`phx`, `Aurora`) | NVN2 | — |
 | [Kirby and the Forgotten Land](01004D300C5AE000/README.md) | `01004D300C5AE000` | 1.1.0 | 11.4.0 | HAL Laboratory's engine (NintendoWare) | NVN | <!-- frame-rate-note --> [60 fps gameplay target](01004D300C5AE000/README.md#frame-rate) |
 | [Kirby and the Forgotten Land – Nintendo Switch 2 Edition + Star-Crossed World](04004D300C5AE001/README.md) | `04004D300C5AE001` | 1.1.0 (Switch 2) | 19.3.7 (Ounce) | HAL Laboratory's engine (NintendoWare) | NVN2 | — |
@@ -221,6 +223,7 @@ Run `python3 dm/tools/docs_games.py` after changing `fps_target`, `fps_max`, `pr
 | [Mario + Rabbids Kingdom Battle](010067300059A000/README.md) | `010067300059A000` | 1.9.589692 | 4.4.0 | Ubisoft Snowdrop | NVN | [60 fps target](010067300059A000/README.md#frame-rate) |
 | [Mario + Rabbids Sparks of Hope](0100317013770000/README.md) | `0100317013770000` | 1.6.2225577 | 13.3.5 | Ubisoft Snowdrop | NVN | [60 fps target](0100317013770000/README.md#frame-rate) |
 | [Mario Party Superstars](01006FE013472000/README.md) | `01006FE013472000` | 1.1.1 | 11.4.3 | NintendoWare Bezel Engine 1.55 | NVN | — |
+| [Mario Strikers: Battle League](010019401051C000/README.md) | `010019401051C000` | 1.3.2 (Mac Quick Battle) | 13.3.0 | Next Level Games' engine, Havok, Wwise | NVN | — |
 | [Mario vs. Donkey Kong](0100B99019412000/README.md) | `0100B99019412000` | 1.0.1 (cartridge base) | 15.3.0 | Nintendo (sead / agl / gsys) | NVN | — |
 | [Mega Man Legacy Collection](01002D4007AE0000/README.md) | `01002D4007AE0000` | 1.0.3 | 3.7.0 | Digital Eclipse's NES emulation | OpenGL | — |
 | [METAL GEAR SOLID: Peace Walker - Master Collection Version](010099801C4FA000/README.md) | `010099801C4FA000` | 1.3.0 | 19.3.11 | a launcher (Unity 6000.1.2f1 IL2CPP, FMOD), [Peace Walker HD Edition](010099801C4FA001/README.md) (Konami's PSP/HD engine) | NVN | <!-- frame-rate-note --> [60 fps gameplay target](010099801C4FA001/README.md#frame-rate) |
@@ -414,6 +417,7 @@ Run `python3 dm/tools/docs_games.py` after changing `fps_target`, `fps_max`, `pr
 | [The Legend of Zelda: Tears of the Kingdom](0100F2C0115B6000/README.md) | `0100F2C0115B6000` | 1.4.3 | 20.5.22 | Nintendo EPD (sead / agl / gsys) | NVN | [60 fps target](0100F2C0115B6000/README.md#frame-rate) |
 | [The Rogue Prince of Persia](01008D9022462000/README.md) | `01008D9022462000` | 1.1.0 | 20.5.29 | Unity 6000.0.64f1 IL2CPP, FMOD | NVN | 60 fps target, [120 fps option](01008D9022462000/README.md#frame-rate) |
 | [The Sokoban](01003B4015BE4000/README.md) | `01003B4015BE4000` | 1.0.0 (base, Mac tested) | 11.4.3 | Unity 2019.4.28f1 IL2CPP, FMOD | NVN | — |
+| [The Talos Principle](010092A00D43C000/README.md) | `010092A00D43C000` | 1.0.2 (Mac opening verified) | 6.5.0 | Croteam's Serious Engine | Vulkan | <!-- frame-rate-note --> [60 fps menu cap](010092A00D43C000/README.md#frame-rate) |
 | [The Witcher 3: Wild Hunt](0100E67012924000/README.md) | `0100E67012924000` | 4.04b | 15.3.0 | CD PROJEKT RED's REDengine 3 (Saber Interactive port) | NVN | 60 fps target |
 | [The Witcher 3: Wild Hunt — Complete Edition](0100A0800E9C4000/README.md) | `0100A0800E9C4000` | 4.04b | 15.3.0 | CD PROJEKT RED's REDengine 3 (Saber Interactive port) | NVN | [60 fps target](0100A0800E9C4000/README.md#frame-rate) |
 | [The World Ends with You -Final Remix-](0100C1500B82E000/README.md) | `0100C1500B82E000` | 1.0.0 (provisional Mac profile) | 4.4.1 | Unity 2017.2.1p3 IL2CPP | NVN | — |
