@@ -371,6 +371,8 @@ Run `python3 dm/tools/docs_games.py` after changing `fps_target`, `fps_max`, `pr
 | [Risk of Rain 2](010076D00E4BA000/README.md) | `010076D00E4BA000` | 1.4.1 (provisional Mac profile) | 16.2.6 | Unity 2021.3.33f1 IL2CPP, Wwise | NVN | — |
 | [Risk of Rain Returns](0100D1801A0F4000/README.md) | `0100D1801A0F4000` | 1.0.5 | 15.3.2 | GameMaker Studio 2 | OpenGL ES | — |
 | [RIVE: Ultimate Edition](010069C00401A000/README.md) | `010069C00401A000` | 1.22 | 8.2.0 | — | NVN | — |
+| [Rogue Legacy](010056500AD50000/README.md) | `010056500AD50000` | 1.0.1 (Mac prologue verified) | 5.4.0 | MonoGame, XACT | NVN | — |
+| [Rogue Legacy 2](01007DA0134C0000/README.md) | `01007DA0134C0000` | 1.2.2 (Mac opening verified) | 16.2.0 | Unity 2020.3.47f1 IL2CPP, FMOD | NVN | — |
 | [ROMANCE OF THE THREE KINGDOMS 8 REMAKE](0100C2A01A730000/README.md) | `0100C2A01A730000` | 1.1.3 | 17.5.3 | Koei Tecmo's KTGL | NVN | <!-- frame-rate-note --> [60 fps mode](0100C2A01A730000/README.md#frame-rate) |
 | [ROMANCE OF THE THREE KINGDOMS XIV: Diplomacy and Strategy Expansion Pack](0100ED7012DB2000/README.md) | `0100ED7012DB2000` | 1.0.10 | 10.4.1 | Koei Tecmo's KTGL | NVN | <!-- frame-rate-note --> [60 fps mode](0100ED7012DB2000/README.md#frame-rate) |
 | [ROMANCE OF THE THREE KINGDOMS XIV with Power-Up Kit (Asia)](0100CD4012DCA000/README.md) | `0100CD4012DCA000` | 1.1.1 | 10.4.1 | Koei Tecmo's KTGL | NVN | — |
@@ -491,6 +493,7 @@ Run `python3 dm/tools/docs_games.py` after changing `fps_target`, `fps_max`, `pr
 | [Tomodachi Life: Living the Dream](010051F0207B2000/README.md) | `010051F0207B2000` | 1.0.2 | 20.5.3 | Nintendo EPD (sead / agl / gsys, NintendoWare) | NVN | [60 fps target](010051F0207B2000/README.md#frame-rate) |
 | [Tony Hawk's Pro Skater 1 + 2](0100CC00102B4000/README.md) | `0100CC00102B4000` | 1.0.3 (Mac tutorial verified) | 11.4.0 | Unreal Engine 4.24, Wwise, Bink | NVN | [60 fps target](0100CC00102B4000/README.md#frame-rate) |
 | [Tony Hawk's Pro Skater 3 + 4](01000AD01F94A000/README.md) | `01000AD01F94A000` | 1.07 (Mac tested) | 18.3.2 | Unreal Engine 4.27.2, Wwise, Bink | NVN | [60 fps target](01000AD01F94A000/README.md#frame-rate) |
+| [TowerFall](0100A1C00359C000/README.md) | `0100A1C00359C000` | 1.4.1.6 (Mac tested) | 7.3.2 | MonoGame, XACT | NVN | — |
 | [Trails in the Sky 1st Chapter](01002C9022770000/README.md) | `01002C9022770000` | 1.0.6 | 19.3.13 | Nihon Falcom's SORA engine | NVN | — |
 | [Trails in the Sky 1st Chapter, Asian release](01001E9023920000/README.md) | `01001E9023920000` | 1.0.6.1 | 19.3.13 | Nihon Falcom's SORA engine | NVN | — |
 | [Trails in the Sky 2nd Chapter](01007A2027548000/README.md) | `01007A2027548000` | 1.0.4 | 21.4.4 | Nihon Falcom's engine | NVN | — |
