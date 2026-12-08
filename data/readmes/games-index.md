@@ -348,6 +348,7 @@ Run `python3 dm/tools/docs_games.py` after changing `fps_target`, `fps_max`, `pr
 | [Portal 2](0100ABD01785C000/README.md) | `0100ABD01785C000` | 1.0.3 | 13.3.0 | Valve's Source engine (21 NROs) | NVN | — |
 | [PRAGMATA](0400C76024710000/README.md) | `0400C76024710000` | v196608 (Switch 2) | 20.5.15 (Ounce) | RE Engine, Havok, Wwise | NVN2 | — |
 | [Princess Peach: Showtime!](01007A3009184000/README.md) | `01007A3009184000` | 1.0.0 | 15.3.2 | Unreal Engine 4.27 (Good-Feel), Wwise | NVN | [60 fps target](01007A3009184000/README.md#frame-rate) |
+| [R-Type Tactics I • II Cosmos](01003A8019D74000/README.md) | `01003A8019D74000` | 1.0.11 (Mac opening verified) | 20.5.17 | Unreal Engine 5.6.1 | NVN | — |
 | [Raging Loop](010020400E1C2000/README.md) | `010020400E1C2000` | 1.0.0 (base) | 7.3.2 | Unity 2018.3.10f1 IL2CPP | NVN | — |
 | [Rayman Legends: Definitive Edition](01005FF002E2A000/README.md) | `01005FF002E2A000` | 1.2 | 1.3.1 | Ubisoft's UbiArt Framework | NVN | — |
 | [Re:ZERO -Starting Life in Another World- The Prophecy of the Throne](01000B20117B8000/README.md) | `01000B20117B8000` | 1.0.0 (base) | 9.5.0 | The Forge renderer | Vulkan | — |
@@ -453,6 +454,7 @@ Run `python3 dm/tools/docs_games.py` after changing `fps_target`, `fps_max`, `pr
 | [Tetris Effect: Connected](0100DE501433A000/README.md) | `0100DE501433A000` | 1.0.0 (base) (Offline) | 10.4.0 | Unreal Engine 4.26.2, Wwise | NVN | — |
 | [Tetris Forever](0100FAA020246000/README.md) | `0100FAA020246000` | 1.0.7 (Mac tested) | 21.4.2 | Digital Eclipse's Bakesale Engine, NintendoSDK_movie | NVN | — |
 | [The Elder Scrolls V: Skyrim](01000A10041EA000/README.md) | `01000A10041EA000` | 1.1.404.0 (provisional Mac profile) | 14.3.0 | Bethesda's Creation Engine, Havok, Bink | NVN | [60 fps target](01000A10041EA000/README.md#frame-rate) |
+| [The Elder Scrolls V: Skyrim Anniversary Edition](04008C6024BB4000/README.md) | `04008C6024BB4000` | 1.7.86.0 (Switch 2, Mac opening tested) | 20.5.17 (Ounce) | Bethesda's Creation Engine, Havok, Bink | NVN2 | — |
 | [The Game of Life 2](0100B620139D8000/README.md) | `0100B620139D8000` | 1.0.2 (Mac tested) | 18.3.2 | Unity 2022.3.43f1 IL2CPP, FMOD | NVN | — |
 | [The Game of Life for Nintendo Switch](010012B020FDA000/README.md) | `010012B020FDA000` | 1.1.1 (Mac tested) | 14.3.1 | Unity 2021.3.16f1 IL2CPP, FMOD | NVN | [60 fps target](010012B020FDA000/README.md#frame-rate) |
 | [The Great Ace Attorney Chronicles](010036E00FB20000/README.md) | `010036E00FB20000` | 1.0.0 (base) | 10.4.1 | Capcom's MT Framework | NVN | <!-- frame-rate-note --> [60 fps patch](010036E00FB20000/README.md#frame-rate) |
