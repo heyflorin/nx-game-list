@@ -364,7 +364,7 @@ Run `python3 dm/tools/docs_games.py` after changing `fps_target`, `fps_max`, `pr
 | [Portal 2](0100ABD01785C000/README.md) | `0100ABD01785C000` | 1.0.3 | 13.3.0 | Valve's Source engine (21 NROs) | NVN | — |
 | [PRAGMATA](0400C76024710000/README.md) | `0400C76024710000` | v196608 (Switch 2) | 20.5.15 (Ounce) | RE Engine, Havok, Wwise | NVN2 | — |
 | [Princess Peach: Showtime!](01007A3009184000/README.md) | `01007A3009184000` | 1.0.0 | 15.3.2 | Unreal Engine 4.27 (Good-Feel), Wwise | NVN | [60 fps target](01007A3009184000/README.md#frame-rate) |
-| [Professor Layton and the New World of Steam](01007E301AA90000/README.md) | `01007E301AA90000` | 1.0.1 (Mac opening verified) | 21.4.2 | Unreal Engine 5, CRIWARE | NVN | — |
+| [Professor Layton and the New World of Steam](01007E301AA90000/README.md) | `01007E301AA90000` | 1.0.1 (Mac opening verified) | 21.4.2 | Unreal Engine 5, CRIWARE | NVN | [60 fps target](01007E301AA90000/README.md#frame-rate) |
 | [R-Type Tactics I • II Cosmos](01003A8019D74000/README.md) | `01003A8019D74000` | 1.0.11 (Mac opening verified) | 20.5.17 | Unreal Engine 5.6.1 | NVN | — |
 | [Raging Loop](010020400E1C2000/README.md) | `010020400E1C2000` | 1.0.0 (base) | 7.3.2 | Unity 2018.3.10f1 IL2CPP | NVN | — |
 | [Rayman Legends: Definitive Edition](01005FF002E2A000/README.md) | `01005FF002E2A000` | 1.2 | 1.3.1 | Ubisoft's UbiArt Framework | NVN | — |
@@ -483,6 +483,7 @@ Run `python3 dm/tools/docs_games.py` after changing `fps_target`, `fps_max`, `pr
 | [The Game of Life 2](0100B620139D8000/README.md) | `0100B620139D8000` | 1.0.2 (Mac tested) | 18.3.2 | Unity 2022.3.43f1 IL2CPP, FMOD | NVN | — |
 | [The Game of Life for Nintendo Switch](010012B020FDA000/README.md) | `010012B020FDA000` | 1.1.1 (Mac tested) | 14.3.1 | Unity 2021.3.16f1 IL2CPP, FMOD | NVN | [60 fps target](010012B020FDA000/README.md#frame-rate) |
 | [The Great Ace Attorney Chronicles](010036E00FB20000/README.md) | `010036E00FB20000` | 1.0.0 (base) | 10.4.1 | Capcom's MT Framework | NVN | <!-- frame-rate-note --> [60 fps patch](010036E00FB20000/README.md#frame-rate) |
+| [The House in Fata Morgana - Dreams of the Revenants Edition](010016101100A000/README.md) | `010016101100A000` | 1.0.0 (base, Mac opening verified) | 9.3.1 | Unity 2017.4.33f1 IL2CPP, FMOD | NVN | — |
 | [The Legend of Heroes: Trails from Zero](01001920156C2000/README.md) | `01001920156C2000` | 1.5.8 (Mac opening verified) | 22.2.8 | Yamaneko, DXVK 1.9.1 | Vulkan | — |
 | [The Legend of Heroes: Trails into Reverie](01008CB0156BC000/README.md) | `01008CB0156BC000` | 1.0.4 | 14.3.0 | PhyreEngine (PH3 Switch port) | NVN | <!-- frame-rate-note --> [60 fps target](01008CB0156BC000/README.md#frame-rate) |
 | [The Legend of Zelda: Breath of the Wild](01007EF00011E000/README.md) | `01007EF00011E000` | 1.9.0 | 20.5.22 | Nintendo EPD (sead / agl / gsys / ksys, Havok) | NVN | [60 fps target](01007EF00011E000/README.md#frame-rate) |
@@ -527,6 +528,7 @@ Run `python3 dm/tools/docs_games.py` after changing `fps_target`, `fps_max`, `pr
 | [Unicorn Overlord](010069401ADB8000/README.md) | `010069401ADB8000` | 1.05 | 16.2.4 | Vanillaware's engine | NVN | — |
 | [Unicorn Overlord, Asian release](010054B01AD92000/README.md) | `010054B01AD92000` | 1.05 | 16.2.4 | Vanillaware's engine | NVN | — |
 | [UnMetal](01008F4014A74000/README.md) | `01008F4014A74000` | 1.2.0 | 14.3.0 | Unepic Fran's own engine (`arcadix`) | OpenGL | — |
+| [Unrailed 2: Back on Track](01006D00241E6000/README.md) | `01006D00241E6000` | v1032.4e57e661 (Mac tutorial opening verified) | 20.5.28 | W4 Games' Godot 4.6.2, .NET NativeAOT, FMOD | NVN | — |
 | [Unrailed!](010042C011476000/README.md) | `010042C011476000` | 1.0.12 (Mac tutorial verified) | 16.2.6 | FNA / .NET NativeAOT, FNA3D, FMOD | OpenGL | — |
 | [Untitled Goose Game](010082400BCC6000/README.md) | `010082400BCC6000` | 1.1.2 (Mac opening verified) | 8.2.0 | Unity 2018.4.1f1 IL2CPP, FMOD | NVN | — |
 | [Valkyria Chronicles 4](01005C600AC68000/README.md) | `01005C600AC68000` | 1.0.0 (base, Mac prologue verified) | 4.5.0 | Sega Fenrir, CRIWARE | NVN | [60 fps target](01005C600AC68000/README.md#frame-rate) |
