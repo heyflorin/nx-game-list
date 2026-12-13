@@ -412,6 +412,7 @@ Run `python3 dm/tools/docs_games.py` after changing `fps_target`, `fps_max`, `pr
 | [Persona 5 Tactica](010087701B092000/README.md) | `010087701B092000` | 1.1.0 | 16.2.0 | Unity 2021.3.23f1 IL2CPP, CRIWARE, FMOD | NVN | [60 fps target](010087701B092000/README.md#frame-rate) |
 | [Phoenix Wright: Ace Attorney Trilogy](0100CB000A142000/README.md) | `0100CB000A142000` | 1.1.0 | 5.5.0 | Unity 2017.4.8f1 IL2CPP, FMOD | NVN | — |
 | [PICROSS S](0100BA0003EEA000/README.md) | `0100BA0003EEA000` | 1.6.1 | 13.3.2 | Unity 2019.4.35f1 IL2CPP, FMOD | NVN | — |
+| [Picross S+](0100D7B01AE58000/README.md) | `0100D7B01AE58000` | 1.0.0 | 16.2.0 | Unity 2021.3.30f1 IL2CPP, FMOD | NVN | — |
 | [PICROSS S CAPCOM CLASSICS edition](01009AD023F90000/README.md) | `01009AD023F90000` | 1.0.3 | 20.5.14 | Unity 6000.0.52f1 IL2CPP, FMOD | NVN | — |
 | [Picross S GENESIS & Master System edition](010089701567A000/README.md) | `010089701567A000` | 1.1.0 | 10.4.1 | Unity 2019.4.8f1 IL2CPP, FMOD | NVN | — |
 | [PICROSS S SNK CLASSICS ＆ NEOGEO edition](0100122023706000/README.md) | `0100122023706000` | 1.0.3 | 20.5.14 | Unity 6000.0.52f1 IL2CPP, FMOD | NVN | — |
@@ -419,6 +420,9 @@ Run `python3 dm/tools/docs_games.py` after changing `fps_target`, `fps_max`, `pr
 | [PICROSS S4](0100C250115DC000/README.md) | `0100C250115DC000` | 1.4.1 | 13.3.2 | Unity 2019.4.35f1 IL2CPP, FMOD | NVN | — |
 | [PICROSS S5](0100AC30133EC000/README.md) | `0100AC30133EC000` | 1.3.1 | 13.3.2 | Unity 2019.4.35f1 IL2CPP, FMOD | NVN | — |
 | [PICROSS S6](010025901432A000/README.md) | `010025901432A000` | 1.3.1 | 13.3.2 | Unity 2019.4.35f1 IL2CPP, FMOD | NVN | — |
+| [PICROSS S7](01009B2016104000/README.md) | `01009B2016104000` | 1.2.0 | 12.3.6 | Unity 2019.4.29f1 IL2CPP, FMOD | NVN | — |
+| [PICROSS S8](01002CE017D26000/README.md) | `01002CE017D26000` | 1.0.0 | 13.3.2 | Unity 2019.4.35f1 IL2CPP, FMOD | NVN | — |
+| [PICROSS S9](010021A0197BA000/README.md) | `010021A0197BA000` | 1.0.0 | 14.3.0 | Unity 2019.4.40f1 IL2CPP, FMOD | NVN | — |
 | [Pikmin 3 Deluxe](0100F4C009322000/README.md) | `0100F4C009322000` | 1.2.0 | 8.2.0 | Nintendo EPD / Eighting (sead, NintendoWare, ARM32) | NVN | — |
 | [Pikmin 4](0100B7C00933A000/README.md) | `0100B7C00933A000` | 1.1.1 | 10.4.8 | Unreal Engine 4.26.2 | NVN | 60 fps target, [120 fps option](0100B7C00933A000/README.md#frame-rate) |
 | [Pikmin 4 – Nintendo Switch 2 Edition](0400B7C00933A000/README.md) | `0400B7C00933A000` | 2.0.0 (Switch 2) | 21.4.1 (Ounce) | Unreal Engine 4.26 | NVN2 | 60 fps target, [120 fps option](0400B7C00933A000/README.md#frame-rate) |
