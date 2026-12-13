@@ -277,10 +277,15 @@ Run `python3 dm/tools/docs_games.py` after changing `fps_target`, `fps_max`, `pr
 | [Immortals Fenyx Rising](01004A600EC0A000/README.md) | `01004A600EC0A000` | 1.3.4 (Mac prologue verified) | 10.4.0 | Ubisoft Anvil, Havok, Wwise | NVN | [60 fps target](01004A600EC0A000/README.md#frame-rate) |
 | [INSIDE](0100D2D009028000/README.md) | `0100D2D009028000` | 1.0.3 (Mac opening verified) | 3.5.2 | Unity 5.6.4p2 IL2CPP, Wwise | NVN | [60 fps target](0100D2D009028000/README.md#frame-rate) |
 | [Into The Breach](010057D00B612000/README.md) | `010057D00B612000` | 1.2.88 (Mac opening verified) | 13.3.5 | Subset Games' engine, FMOD, Lua | NVN | — |
+| [Islanders](0100522014E10000/README.md) | `0100522014E10000` | 1.0.1 (Mac tutorial verified) | 10.4.1 | Unity 2019.4.21f1 IL2CPP, FMOD | NVN | — |
+| [ISLANDERS: New Shores](0100522020894000/README.md) | `0100522020894000` | 1.0.7 (Mac tutorial verified) | 18.3.7 | Unity 2022.3.51f1 IL2CPP, FMOD | NVN | [60 fps target](0100522020894000/README.md#frame-rate) |
+| [Istanbul: Digital Edition](01008E700CAAC000/README.md) | `01008E700CAAC000` | 1.2.6 (Mac tutorial verified) | 20.5.19 | Unity 6000.0.58f2 IL2CPP, FMOD | NVN | — |
 | [It Takes Two](010092A0172E4000/README.md) | `010092A0172E4000` | 1.0.3, 1.0.5 (Mac tested) | 13.3.5 | Unreal Engine 4 (Hazelight, AngelScript), Wwise | NVN | [60 fps target](010092A0172E4000/README.md#frame-rate) |
 | [Jack Jeanne](010036D01937E000/README.md) | `010036D01937E000` | 1.0.2 (Mac opening verified) | 14.3.0 | Unity 2020.3.36f1 IL2CPP, FMOD | NVN | — |
 | [JoJo's Bizarre Adventure: All-Star Battle R](010017A0128C4000/README.md) | `010017A0128C4000` | 2.3.3 (Mac tested) | 13.3.2 | CyberConnect2, CRIWARE | NVN | <!-- frame-rate-note --> [60 fps patch](010017A0128C4000/README.md#frame-rate) |
 | [JUMP FORCE Deluxe Edition](0100183010F12000/README.md) | `0100183010F12000` | 1.08 (Mac opening verified) | 9.3.1 | Unreal Engine 4.22.3, CRIWARE | NVN | [60 fps target](0100183010F12000/README.md#frame-rate) |
+| [Killer Queen Black](0100F2900B3E2000/README.md) | `0100F2900B3E2000` | 1.67 (Mac tutorial verified) | 10.4.1 | Unity 2019.4.17f1 IL2CPP, FMOD | NVN | — |
+| [King of Tokyo](0100204021538000/README.md) | `0100204021538000` | 1.1.5 | 20.5.19 | Unity 6000.0.60f1 IL2CPP, FMOD | NVN | — |
 | [Kingdom Hearts HD 1.5 + 2.5 ReMIX](010090C022978000/README.md) | `010090C022978000` | 1.0.0 (Mac bring-up) | 20.5.24 | Square Enix's collection launcher and game engines | Vulkan | — |
 | [Kirby Air Riders](040077201BE50000/README.md) | `040077201BE50000` | v458752 (Switch 2) | 20.5.26 (Ounce) | Its own engine (`phx`, `Aurora`) | NVN2 | — |
 | [Kirby and the Forgotten Land](01004D300C5AE000/README.md) | `01004D300C5AE000` | 1.1.0 | 11.4.0 | HAL Laboratory's engine (NintendoWare) | NVN | <!-- frame-rate-note --> [60 fps gameplay target](01004D300C5AE000/README.md#frame-rate) |
