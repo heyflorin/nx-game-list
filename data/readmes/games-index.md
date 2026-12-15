@@ -353,6 +353,7 @@ Run `python3 dm/tools/docs_games.py` after changing `fps_target`, `fps_max`, `pr
 | [Minecraft for Nintendo Switch](0100D71004694000/README.md) | `0100D71004694000` | 1.26.62 | 20.5.14 | RenderDragon, FMOD | Vulkan | — |
 | [Minecraft Legends](01007C6012CC8000/README.md) | `01007C6012CC8000` | 1.18.19068.0 (Mac campaign intro checked) | 14.3.0 | RenderDragon, FMOD, Bink 2 | NVN | — |
 | [Minecraft: Nintendo Switch Edition](01006BD001E06000/README.md) | `01006BD001E06000` | 1.0.17 | 4.4.1 | 4J Studios' engine | NVN | — |
+| [Minecraft: Story Mode - Season Two](01003EF007ABA000/README.md) | `01003EF007ABA000` | 1.0.0 (Mac opening verified) | 4.5.0 | Telltale Tool, FMOD | NVN | — |
 | [Mini Motorways](01000D3015088000/README.md) | `01000D3015088000` | 1.22 | 19.3.14 | Unity 2022.3.62f2 IL2CPP, FMOD | NVN | — |
 | [MIO: Memories in Orbit](01000A001E978000/README.md) | `01000A001E978000` | 1.2.0.0 (Mac opening checked) | 20.5.17 | Douze Dixièmes’ Tonic, FMOD | NVN | [60 fps target](01000A001E978000/README.md#frame-rate) |
 | [MIYAMOTO](0100A3E015E2C000/README.md) | `0100A3E015E2C000` | 1.0.0 (base, Mac opening checked) | 17.5.8 | Unity 2021.3.34f1 IL2CPP, FMOD | NVN | — |
@@ -566,7 +567,7 @@ Run `python3 dm/tools/docs_games.py` after changing `fps_target`, `fps_max`, `pr
 | [Super Mario Maker 2](01009B90006DC000/README.md) | `01009B90006DC000` | 3.0.3 (Mac opening verified) | 7.3.2 | Nintendo EPD (sead / agl / gsys, NintendoWare) | NVN | — |
 | [Super Mario Odyssey](0100000000010000/README.md) | `0100000000010000` | 1.4.1 | 7.3.2 | Nintendo EPD (sead / agl, NintendoWare) | NVN | — |
 | [Super Mario Party](010036B0034E4000/README.md) | `010036B0034E4000` | 1.1.0 | 9.4.0 | NintendoWare Bezel Engine 1.21.1 | NVN | — |
-| [Super Mario Party Jamboree](0100965017338000/README.md) | `0100965017338000` | 2.3.0 | 17.5.9 | NintendoWare Bezel Engine 2.9 | NVN | — |
+| [Super Mario Party Jamboree](0100965017338000/README.md) | `0100965017338000` | 2.3.0 | 17.5.9 | NintendoWare Bezel Engine 2.9 ([Switch 2 Edition + Jamboree TV](0400965017338001/README.md)) | NVN / NVN2 | — |
 | [Super Mario RPG](0100BC0018138000/README.md) | `0100BC0018138000` | 1.0.1 | 14.3.1 | Unity 2021.3.15f1 IL2CPP, CRIWARE | NVN | — |
 | [Super Monkey Ball Banana Mania](010001701248C000/README.md) | `010001701248C000` | 1.0.4 | 10.4.1 | Unity 2020.2.7f1 IL2CPP, CRIWARE, FMOD | NVN | — |
 | [Super Monkey Ball Banana Rumble](010031F019294000/README.md) | `010031F019294000` | 2.20 | 17.5.8 | Unity 2022.3.30f1 IL2CPP, CRIWARE, FMOD | NVN | — |
