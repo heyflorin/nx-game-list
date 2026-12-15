@@ -88,7 +88,7 @@ Run `python3 dm/tools/docs_games.py` after changing `fps_target`, `fps_max`, `pr
 | [art of rally](0100A88012504000/README.md) | `0100A88012504000` | 1.1.9 (Mac opening verified) | 13.3.2 | Unity 2019.4.40f1 IL2CPP, FMOD | NVN | — |
 | [Assassin's Creed III Remastered](01007F600B134000/README.md) | `01007F600B134000` | 1.0.0 (provisional Mac profile) | 5.4.0 | Ubisoft Scimitar / Anvil | NVN | [60 fps target](01007F600B134000/README.md#frame-rate) |
 | [Assassin's Creed The Ezio Collection](0100670014482000/README.md) | `0100670014482000` | 1.3 (partial Mac validation) | 11.4.3 | Ubisoft Scimitar / Anvil, Havok, Wwise, Bink | NVN | [60 fps target](0100670014482000/README.md#frame-rate), <!-- frame-rate-note --> [Revelations and The Lost Archive 60 fps target](0100670014482000/README.md#frame-rate) |
-| [Assassin's Creed The Rebel Collection](010044700DEB0000/README.md) | `010044700DEB0000` | 1.0.0 | 8.2.0 | Ubisoft Scimitar / Anvil, Havok, Wwise, Bink | NVN | — |
+| [Assassin's Creed The Rebel Collection](010044700DEB0000/README.md) | `010044700DEB0000` | 1.0.0 | 8.2.0 | Ubisoft Scimitar / Anvil, Havok, Wwise, Bink | NVN | [60 fps target](010044700DEB0000/README.md#frame-rate), <!-- frame-rate-note --> [Rogue 60 fps target](010044700DEB0001/README.md#frame-rate) |
 | [Atari 50: The Anniversary Celebration](010099801870E000/README.md) | `010099801870E000` | 1.0.11 (Mac, arcade Asteroids) | 20.5.14 | Digital Eclipse's Bakesale Engine | NVN | — |
 | [Atelier Ryza 2: Lost Legends & the Secret Fairy](01009A9012022000/README.md) | `01009A9012022000` | 1.0.7 | 9.6.0 | Gust's engine on Koei Tecmo's KTGL | NVN | — |
 | [Atelier Ryza 2: Lost Legends & the Secret Fairy DX](01004D5023B32000/README.md) | `01004D5023B32000` | 1.1.0 | 18.3.2 | Gust's engine on Koei Tecmo's KTGL | NVN | [60 fps target](01004D5023B32000/README.md#frame-rate) |
@@ -107,6 +107,8 @@ Run `python3 dm/tools/docs_games.py` after changing `fps_target`, `fps_max`, `pr
 | [Batman: Arkham Asylum](0100E870163CA000/README.md) | `0100E870163CA000` | 1.0.1 (provisional Mac profile) | 14.3.0 | Unreal Engine 3 (Rocksteady), FMOD, Scaleform, Bink | NVN | <!-- frame-rate-note --> [60 fps mode](0100E870163CA000/README.md#frame-rate) |
 | [Batman: Arkham City](01003F00163CE000/README.md) | `01003F00163CE000` | 1.0.2 | 14.3.0 | Unreal Engine 3 (Rocksteady), Wwise, CRI Sofdec | NVN | [60 fps target](01003F00163CE000/README.md#frame-rate) |
 | [Batman: Arkham Knight](0100ACD0163D0000/README.md) | `0100ACD0163D0000` | 1.0.5 | 14.3.0 | Unreal Engine 3 (Rocksteady), Wwise | NVN | [60 fps target](0100ACD0163D0000/README.md#frame-rate) |
+| [Batman: The Enemy Within](0100E6300AA3A000/README.md) | `0100E6300AA3A000` | 1.0.3 (Mac opening verified) | 8.2.1 | Telltale Tool, FMOD | NVN | — |
+| [Batman: The Telltale Series](0100011005D92000/README.md) | `0100011005D92000` | 1.0.4 (Mac opening verified) | 8.2.1 | Telltale Tool, FMOD | NVN | — |
 | [Bayonetta](010076F0049A2000/README.md) | `010076F0049A2000` | 1.1 | 3.6.0 | PlatinumGames' engine (Wii U form) | NVN | — |
 | [Bayonetta 2](01007960049A0000/README.md) | `01007960049A0000` | 1.2 | 3.6.0 | PlatinumGames' engine (Wii U form) | NVN | — |
 | [Bayonetta 3](01004A4010FEA000/README.md) | `01004A4010FEA000` | 1.2.0 | 13.3.2 | PlatinumGames' engine | NVN | — |
