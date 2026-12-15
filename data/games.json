@@ -32,6 +32,22 @@
 "switch2": false
 },
 {
+"name": "Ken Follett's The Pillars of the Earth",
+"id": "010000C013C42000",
+"update": "None (v0)",
+"status": "Profile present, not verified on a phone",
+"note": "",
+"switch2": false
+},
+{
+"name": "Batman: The Telltale Series",
+"id": "0100011005D92000",
+"update": "1.0.4 (v196608)",
+"status": "Profile present, not verified on a phone",
+"note": "",
+"switch2": false
+},
+{
 "name": "Super Monkey Ball Banana Mania",
 "id": "010001701248C000",
 "update": "1.0.4 (v262144)",
@@ -448,6 +464,14 @@
 "switch2": false
 },
 {
+"name": "The Expanse: A Telltale Series - Deluxe Edition",
+"id": "01001DD020796000",
+"update": "None (v0)",
+"status": "Profile present, not verified on a phone",
+"note": "",
+"switch2": false
+},
+{
 "name": "Capcom Arcade Stadium",
 "id": "01001E0013208000",
 "update": "1.0.9 (v589824)",
@@ -522,6 +546,14 @@
 {
 "name": "Well Dweller",
 "id": "0100217023F6C000",
+"update": "None (v0)",
+"status": "Profile present, not verified on a phone",
+"note": "",
+"switch2": false
+},
+{
+"name": "PICROSS S9",
+"id": "010021A0197BA000",
 "update": "None (v0)",
 "status": "Profile present, not verified on a phone",
 "note": "",
@@ -723,6 +755,14 @@
 "name": "Baba Is You",
 "id": "01002CD00A51C000",
 "update": "1.0.12 (v786432)",
+"status": "Profile present, not verified on a phone",
+"note": "",
+"switch2": false
+},
+{
+"name": "PICROSS S8",
+"id": "01002CE017D26000",
+"update": "None (v0)",
 "status": "Profile present, not verified on a phone",
 "note": "",
 "switch2": false
@@ -1000,6 +1040,14 @@
 "switch2": false
 },
 {
+"name": "Hyper Light Drifter - Special Edition",
+"id": "01003B200B372000",
+"update": "1.3.1 (v262144)",
+"status": "Profile present, not verified on a phone",
+"note": "",
+"switch2": false
+},
+{
 "name": "The Sokoban",
 "id": "01003B4015BE4000",
 "update": "None (v0)",
@@ -1043,6 +1091,14 @@
 "name": "Deep Rock Galactic: Survivor",
 "id": "01003EC027CC8000",
 "update": "1.0.3 (v196608)",
+"status": "Profile present, not verified on a phone",
+"note": "",
+"switch2": false
+},
+{
+"name": "Minecraft: Story Mode - Season Two",
+"id": "01003EF007ABA000",
+"update": "None (v0)",
 "status": "Profile present, not verified on a phone",
 "note": "",
 "switch2": false
@@ -1171,6 +1227,14 @@
 "name": "Sid Meier's Civilization VI",
 "id": "010044500C182000",
 "update": "1.2.19 (v1638400)",
+"status": "Profile present, not verified on a phone",
+"note": "",
+"switch2": false
+},
+{
+"name": "Assassin's Creed The Rebel Collection",
+"id": "010044700DEB0000",
+"update": "None (v0)",
 "status": "Profile present, not verified on a phone",
 "note": "",
 "switch2": false
@@ -1656,6 +1720,14 @@
 "switch2": false
 },
 {
+"name": "The Walking Dead: The Final Season",
+"id": "010060F00AA70000",
+"update": "1.0.3 (v196608)",
+"status": "Profile present, not verified on a phone",
+"note": "",
+"switch2": false
+},
+{
 "name": "Ori and the Blind Forest: Definitive Edition",
 "id": "010061D00DB74000",
 "update": "1.0.2 (v131072)",
@@ -1707,6 +1779,14 @@
 "name": "SUPER ROBOT WARS Y",
 "id": "010063301BD50000",
 "update": "1.4.1 (v720896)",
+"status": "Profile present, not verified on a phone",
+"note": "",
+"switch2": false
+},
+{
+"name": "SHIN MEGAMI TENSEI V",
+"id": "010063B012DC6000",
+"update": "1.0.2 (v131072)",
 "status": "Profile present, not verified on a phone",
 "note": "",
 "switch2": false
@@ -1946,6 +2026,14 @@
 {
 "name": "ACA NEOGEO THE KING OF FIGHTERS '96",
 "id": "01006F0004FB4000",
+"update": "None (v0)",
+"status": "Profile present, not verified on a phone",
+"note": "",
+"switch2": false
+},
+{
+"name": "Cultist Simulator: Initiate Edition",
+"id": "01006F40119B6000",
 "update": "None (v0)",
 "status": "Profile present, not verified on a phone",
 "note": "",
@@ -2392,6 +2480,14 @@
 "switch2": false
 },
 {
+"name": "Touhou Danmaku Kagura Phantasia Lost",
+"id": "010082301EC24000",
+"update": "1.18.1 (v2490368)",
+"status": "Profile present, not verified on a phone",
+"note": "",
+"switch2": false
+},
+{
 "name": "Untitled Goose Game",
 "id": "010082400BCC6000",
 "update": "1.1.2 (v458752)",
@@ -2632,6 +2728,14 @@
 "switch2": false
 },
 {
+"name": "The Journey Down Trilogy",
+"id": "01008EF00C900000",
+"update": "None (v0)",
+"status": "Profile present, not verified on a phone",
+"note": "",
+"switch2": false
+},
+{
 "name": "Darkest Dungeon",
 "id": "01008F1008DA6000",
 "update": "1.3.0 (v393216)",
@@ -2752,6 +2856,14 @@
 "switch2": false
 },
 {
+"name": "Downwell",
+"id": "010093D00C726000",
+"update": "1.0.2 (v131072)",
+"status": "Profile present, not verified on a phone",
+"note": "",
+"switch2": false
+},
+{
 "name": "CAPCOM BEAT 'EM UP BUNDLE",
 "id": "010094E00B52E000",
 "update": "1.0.1 (v65536)",
@@ -2856,6 +2968,14 @@
 "switch2": false
 },
 {
+"name": "World War Z",
+"id": "010099F013898000",
+"update": "1.0.8 (v458752)",
+"status": "Profile present, not verified on a phone",
+"note": "",
+"switch2": false
+},
+{
 "name": "Atelier Ryza 2: Lost Legends & the Secret Fairy",
 "id": "01009A9012022000",
 "update": "1.0.7 (v458752)",
@@ -2875,6 +2995,14 @@
 "name": "PICROSS S CAPCOM CLASSICS edition",
 "id": "01009AD023F90000",
 "update": "1.0.3 (v196608)",
+"status": "Profile present, not verified on a phone",
+"note": "",
+"switch2": false
+},
+{
+"name": "PICROSS S7",
+"id": "01009B2016104000",
+"update": "1.2.0 (v131072)",
 "status": "Profile present, not verified on a phone",
 "note": "",
 "switch2": false
@@ -2962,7 +3090,7 @@
 {
 "name": "The Rise of the Golden Idol",
 "id": "01009F301D746000",
-"update": "1.5.0 (v327680)",
+"update": "1.15.0 (v983040)",
 "status": "Profile present, not verified on a phone",
 "note": "",
 "switch2": false
@@ -3392,6 +3520,14 @@
 "switch2": false
 },
 {
+"name": "Cave Story+",
+"id": "0100B7D0022EE000",
+"update": "1.3 (v196608)",
+"status": "Profile present, not verified on a phone",
+"note": "",
+"switch2": false
+},
+{
 "name": "SUPER BOMBERMAN R 2",
 "id": "0100B87017D94000",
 "update": "1.3.1 (v327680)",
@@ -3784,6 +3920,14 @@
 "switch2": false
 },
 {
+"name": "Crysis 3 Remastered",
+"id": "0100CD3010AE2000",
+"update": "1.3.0 (v262144)",
+"status": "Profile present, not verified on a phone",
+"note": "",
+"switch2": false
+},
+{
 "name": "ROMANCE OF THE THREE KINGDOMS XIV with Power-Up Kit (Asia)",
 "id": "0100CD4012DCA000",
 "update": "1.1.1 (v786432)",
@@ -3867,6 +4011,14 @@
 "name": "Risk of Rain Returns",
 "id": "0100D1801A0F4000",
 "update": "1.0.5 (v196608)",
+"status": "Profile present, not verified on a phone",
+"note": "",
+"switch2": false
+},
+{
+"name": "The Case of the Golden Idol",
+"id": "0100D1C01B5B6000",
+"update": "1.0.4 (v262144)",
 "status": "Profile present, not verified on a phone",
 "note": "",
 "switch2": false
@@ -3963,6 +4115,14 @@
 "name": "Minecraft for Nintendo Switch",
 "id": "0100D71004694000",
 "update": "1.26.62 (v10747904)",
+"status": "Profile present, not verified on a phone",
+"note": "",
+"switch2": false
+},
+{
+"name": "Picross S+",
+"id": "0100D7B01AE58000",
+"update": "None (v0)",
 "status": "Profile present, not verified on a phone",
 "note": "",
 "switch2": false
@@ -4075,6 +4235,14 @@
 "name": "LUNAR Remastered Collection",
 "id": "0100DCD01E9EE000",
 "update": "1.0.3 (v196608)",
+"status": "Profile present, not verified on a phone",
+"note": "",
+"switch2": false
+},
+{
+"name": "Mina the Hollower",
+"id": "0100DCD01F306000",
+"update": "1.0.6 (v327680)",
 "status": "Profile present, not verified on a phone",
 "note": "",
 "switch2": false
@@ -4195,6 +4363,14 @@
 "name": "Darkest Dungeon II",
 "id": "0100E5E01C098000",
 "update": "1.1.0 (v655360)",
+"status": "Profile present, not verified on a phone",
+"note": "",
+"switch2": false
+},
+{
+"name": "Batman: The Enemy Within",
+"id": "0100E6300AA3A000",
+"update": "1.0.3 (v65536)",
 "status": "Profile present, not verified on a phone",
 "note": "",
 "switch2": false
@@ -4646,6 +4822,16 @@
 "fork": "Not tried"
 },
 {
+"name": "Metroid Prime 4: Beyond – Nintendo Switch 2 Edition",
+"id": "040019A01E2F2001",
+"update": "1.1.0 (v0)",
+"status": "Profile present, not verified on a phone",
+"note": "",
+"switch2": true,
+"upstream": "Mac opening and Tanamaar arrival tested at locked 60 fps (1.1.0, NUP). iPhone and iPad remain untested",
+"fork": "Not tried"
+},
+{
 "name": "Yoshi and the Mysterious Book",
 "id": "0400245021D2C000",
 "update": "1.0.2 (v131072)",
@@ -4866,6 +5052,16 @@
 "fork": "Not tried"
 },
 {
+"name": "FINAL FANTASY VII REMAKE INTERGRADE",
+"id": "040093D0233B0000",
+"update": "1.0.1 (v0)",
+"status": "Profile present, not verified on a phone",
+"note": "",
+"switch2": true,
+"upstream": "Mac opening and Mako Reactor 1 verified at 60 fps target (1.0.1, NUP). No IPA built",
+"fork": "Not tried"
+},
+{
 "name": "Hogwarts Legacy",
 "id": "04009570209F8000",
 "update": "None (v0)",
@@ -4888,11 +5084,11 @@
 {
 "name": "Pokémon Pokopia",
 "id": "0400A3A01EE4C000",
-"update": "v655360",
+"update": "3.0.0 (v720896)",
 "status": "Profile present, not verified on a phone",
 "note": "Switch 2, Mac only, from a dump",
 "switch2": true,
-"upstream": "Plays on the Mac (update v655360). No IPA built",
+"upstream": "Plays on the Mac (3.0.0 / v720896 and 2.0.1 / v655360, ~60 fps). No IPA built",
 "fork": "Not tried"
 },
 {
