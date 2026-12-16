@@ -443,6 +443,7 @@ Run `python3 dm/tools/docs_games.py` after changing `fps_target`, `fps_max`, `pr
 | [Pikmin 3 Deluxe](0100F4C009322000/README.md) | `0100F4C009322000` | 1.2.0 | 8.2.0 | Nintendo EPD / Eighting (sead, NintendoWare, ARM32) | NVN | — |
 | [Pikmin 4](0100B7C00933A000/README.md) | `0100B7C00933A000` | 1.1.1 | 10.4.8 | Unreal Engine 4.26.2 | NVN | 60 fps target, [120 fps option](0100B7C00933A000/README.md#frame-rate) |
 | [Pikmin 4 – Nintendo Switch 2 Edition](0400B7C00933A000/README.md) | `0400B7C00933A000` | 2.0.0 (Switch 2) | 21.4.1 (Ounce) | Unreal Engine 4.26 | NVN2 | 60 fps target, [120 fps option](0400B7C00933A000/README.md#frame-rate) |
+| [Plants vs. Zombies: Battle for Neighborville](0100C56010FD8000/README.md) | `0100C56010FD8000` | 1.0.4 | 10.4.0 | Frostbite 2018.2 | NVN | [60 fps target](0100C56010FD8000/README.md#frame-rate) |
 | [Plants vs. Zombies: Replanted](01008C50239BE000/README.md) | `01008C50239BE000` | 1.5.1 | 20.5.17 | Unity 6000.0.52f1 IL2CPP, FMOD | NVN | — |
 | [Pokémon Brilliant Diamond](0100000011D90000/README.md) | `0100000011D90000` | 1.3.0 | 11.4.3 | Unity 2019.4.27f1 IL2CPP | NVN | [60 fps target](0100000011D90000/README.md#frame-rate) |
 | [Pokémon FireRed Version](0100554023408000/README.md) | `0100554023408000` | 1.0.0 | 20.5.19 | Game Boy Advance emulator | NVN | — |
@@ -634,7 +635,7 @@ Run `python3 dm/tools/docs_games.py` after changing `fps_target`, `fps_max`, `pr
 | [Timespinner](0100DD300CF3A000/README.md) | `0100DD300CF3A000` | 1.0.2 (Mac opening verified) | 19.3.3 | FNA / .NET NativeAOT, SDL GPU | Vulkan | — |
 | [Tomb Raider I-III Remastered Starring Lara Croft](010024601BB16000/README.md) | `010024601BB16000` | 1.1.4 (Mac opening verified) | 20.5.17 | Custom engine | OpenGL | — |
 | [Tomb Raider: Definitive Edition](0100092021C80000/README.md) | `0100092021C80000` | 1.0.4 (Mac opening verified) | 19.3.11 | Foundation Engine, FMOD, Bink | NVN | [60 fps target](0100092021C80000/README.md#frame-rate-and-audio) |
-| [Tomodachi Life: Living the Dream](010051F0207B2000/README.md) | `010051F0207B2000` | 1.0.2 | 20.5.3 | Nintendo EPD (sead / agl / gsys, NintendoWare) | NVN | [60 fps target](010051F0207B2000/README.md#frame-rate) |
+| [Tomodachi Life: Living the Dream](010051F0207B2000/README.md) | `010051F0207B2000` | 1.0.2, 1.0.4 | 20.5.3 | Nintendo EPD (sead / agl / gsys, NintendoWare) | NVN | [60 fps target](010051F0207B2000/README.md#frame-rate) |
 | [Tony Hawk's Pro Skater 1 + 2](0100CC00102B4000/README.md) | `0100CC00102B4000` | 1.0.3 (Mac tutorial verified) | 11.4.0 | Unreal Engine 4.24, Wwise, Bink | NVN | [60 fps target](0100CC00102B4000/README.md#frame-rate) |
 | [Tony Hawk's Pro Skater 3 + 4](01000AD01F94A000/README.md) | `01000AD01F94A000` | 1.07 (Mac tested) | 18.3.2 | Unreal Engine 4.27.2, Wwise, Bink | NVN | [60 fps target](01000AD01F94A000/README.md#frame-rate) |
 | [Touhou Danmaku Kagura Phantasia Lost](010082301EC24000/README.md) | `010082301EC24000` | 1.18.1 (Mac opening verified) | 21.4.0 | Unity 6000.0.68f1 IL2CPP, CRIWARE, FMOD | NVN | — |
