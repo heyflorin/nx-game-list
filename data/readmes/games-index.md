@@ -310,6 +310,7 @@ Run `python3 dm/tools/docs_games.py` after changing `fps_target`, `fps_max`, `pr
 | [Ikaruga](01009F20086A0000/README.md) | `01009F20086A0000` | 1.0.2 (Mac Chapter 1 verified) | 3.5.0 | Treasure's engine, NintendoWare Atk | NVN | — |
 | [Immortals Fenyx Rising](01004A600EC0A000/README.md) | `01004A600EC0A000` | 1.3.4 (Mac prologue verified) | 10.4.0 | Ubisoft Anvil, Havok, Wwise | NVN | [60 fps target](01004A600EC0A000/README.md#frame-rate) |
 | [INAZUMA ELEVEN: Victory Road](0100B36008F90000/README.md) | `0100B36008F90000` | 7.3.0 (Mac opening verified) | 20.5.15 | Level-5's engine, CRIWARE, EOS/KITT | NVN | — |
+| [Inscryption](010027F017B12000/README.md) | `010027F017B12000` | 1.34.0 (Mac opening verified) | 14.3.0 | Unity 2019.4.39f1 IL2CPP, FMOD, NintendoSDK_movie | NVN | [60 fps target](010027F017B12000/README.md#frame-rate) |
 | [INSIDE](0100D2D009028000/README.md) | `0100D2D009028000` | 1.0.3 (Mac opening verified) | 3.5.2 | Unity 5.6.4p2 IL2CPP, Wwise | NVN | [60 fps target](0100D2D009028000/README.md#frame-rate) |
 | [Into The Breach](010057D00B612000/README.md) | `010057D00B612000` | 1.2.88 (Mac opening verified) | 13.3.5 | Subset Games' engine, FMOD, Lua | NVN | — |
 | [Islanders](0100522014E10000/README.md) | `0100522014E10000` | 1.0.1 (Mac tutorial verified) | 10.4.1 | Unity 2019.4.21f1 IL2CPP, FMOD | NVN | — |
@@ -321,6 +322,7 @@ Run `python3 dm/tools/docs_games.py` after changing `fps_target`, `fps_max`, `pr
 | [JUMP FORCE Deluxe Edition](0100183010F12000/README.md) | `0100183010F12000` | 1.08 (Mac opening verified) | 9.3.1 | Unreal Engine 4.22.3, CRIWARE | NVN | [60 fps target](0100183010F12000/README.md#frame-rate) |
 | [Katana ZERO](010029600D56A000/README.md) | `010029600D56A000` | 1.0.5 (Mac opening verified) | 5.4.0 | GameMaker, NintendoSDK_movie | OpenGL ES | — |
 | [Ken Follett's The Pillars of the Earth](010000C013C42000/README.md) | `010000C013C42000` | 1.2.13170 (Mac tutorial opening verified) | 14.3.0 | Visionaire | NVN | — |
+| [Kentucky Route Zero: TV Edition](0100327005C94000/README.md) | `0100327005C94000` | 1.0.4 (Mac opening verified) | 16.2.0 | Unity 2021.3.24f1 IL2CPP, FMOD, NintendoSDK_movie | NVN | — |
 | [Killer Queen Black](0100F2900B3E2000/README.md) | `0100F2900B3E2000` | 1.67 (Mac tutorial verified) | 10.4.1 | Unity 2019.4.17f1 IL2CPP, FMOD | NVN | — |
 | [King of Tokyo](0100204021538000/README.md) | `0100204021538000` | 1.1.5 | 20.5.19 | Unity 6000.0.60f1 IL2CPP, FMOD | NVN | — |
 | [Kingdom Come: Deliverance - Royal Edition](0100650018FE0000/README.md) | `0100650018FE0000` | 1.9.6H (Mac opening verified) | 14.3.0 | CryEngine (Saber Switch port), FMOD, NintendoSDK_movie | NVN | [60 fps target](0100650018FE0000/README.md#frame-rate) |
