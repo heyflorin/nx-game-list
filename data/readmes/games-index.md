@@ -337,6 +337,7 @@ Run `python3 dm/tools/docs_games.py` after changing `fps_target`, `fps_max`, `pr
 | [Layton's Mystery Journey: Katrielle and the Millionaires' Conspiracy – Deluxe Edition](0100FB700D224000/README.md) | `0100FB700D224000` | 1.0.1 (Mac opening verified) | 7.3.2 | CRIWARE, NintendoSDK_movie | OpenGL | — |
 | [LEGO CITY UNDERCOVER](01003A30012C0000/README.md) | `01003A30012C0000` | 1.0.2 | 1.3.1 | Traveller's Tales' engine | NVN | [60 fps target](01003A30012C0000/README.md#frame-rate) |
 | [LEGO Harry Potter Collection](010052A00B5D2000/README.md) | `010052A00B5D2000` | 1.0.1 | 5.4.0 | Traveller's Tales / Double Eleven | NVN | — |
+| [LEGO Horizon Adventures](010073C01AF34000/README.md) | `010073C01AF34000` | 1.4.0 (Mac opening verified) | 16.2.0 | Unreal Engine 5, Wwise, Bink 2 | NVN | [60 fps target](010073C01AF34000/README.md#frame-rate) |
 | [LEGO MARVEL Super Heroes](01006F600FFC8000/README.md) | `01006F600FFC8000` | 1.0.1 | 9.3.1 | Traveller's Tales' engine, Havok | NVN | [60 fps target](01006F600FFC8000/README.md#frame-rate) |
 | [LEGO Star Wars: The Skywalker Saga](010042D00D900000/README.md) | `010042D00D900000` | 1.10.0 | 12.3.6 | Traveller's Tales' engine | NVN | [60 fps target](010042D00D900000/README.md#frame-rate) |
 | [LEGO Voyagers](01005B901F8EE000/README.md) | `01005B901F8EE000` | 1.1.0 (Mac opening verified) | 18.3.2 | Unity 2022.3.52f1 IL2CPP, FMOD | NVN | — |
@@ -441,6 +442,7 @@ Run `python3 dm/tools/docs_games.py` after changing `fps_target`, `fps_max`, `pr
 | [Octopath Traveler 0](01005270232F2000/README.md) | `01005270232F2000` | 1.0.5 | 19.3.13 | Unreal Engine 5 | NVN | [60 fps target](01005270232F2000/README.md#frame-rate) |
 | [OCTOPATH TRAVELER II](0100A3501946E000/README.md) | `0100A3501946E000` | 1.1.1 | 12.3.2 | Unreal Engine 4.27 | NVN | [60 fps target](0100A3501946E000/README.md#frame-rate) |
 | [ŌKAMI HD](0100276009872000/README.md) | `0100276009872000` | 1.0.0 (base) | 4.5.0 | Clover Studio's PS2 engine, remastered; CRIWARE | NVN | <!-- frame-rate-note --> [60 fps mode](0100276009872000/README.md#frame-rate) |
+| [OlliOlli World](0100C5D01128E000/README.md) | `0100C5D01128E000` | 1.3.1b (Mac opening verified) | 13.3.0 | Unity 2020.3.22f1 IL2CPP, FMOD, NintendoSDK_movie | NVN | — |
 | [Opus Magnum: Complete Edition](0100BE1025DA8000/README.md) | `0100BE1025DA8000` | 1.4.1 | 20.5.19 | Unity 6000.0.58f2 IL2CPP, FMOD | NVN | — |
 | [OPUS: The Day We Found Earth](010049C0075F0000/README.md) | `010049C0075F0000` | 3.1.0 (Mac opening tested) | 8.2.1 | Unity 2017.4.27f1 IL2CPP, FMOD | NVN | — |
 | [Orbitals](040032B023CA4000/README.md) | `040032B023CA4000` | 1.1.2.0 (Switch 2) | 21.4.2 (Ounce) | Unreal Engine 5.6.1, Wwise, Bink 2 | NVN2 | [60 fps target](040032B023CA4000/README.md#frame-rate) |
