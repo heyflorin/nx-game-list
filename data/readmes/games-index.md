@@ -249,8 +249,10 @@ Run `python3 dm/tools/docs_games.py` after changing `fps_target`, `fps_max`, `pr
 | [ELDEN RING Tarnished Edition](0400F5802371E000/README.md) | `0400F5802371E000` | 1.0.1 (Switch 2) | 19.3.9 (Ounce) | FromSoftware's engine, Havok, Wwise, Bink 2 | NVN2 | [60 fps target](0400F5802371E000/README.md#frame-rate) |
 | [ENDER LILIES: Quietus of the Knights](0100CCF012E9A000/README.md) | `0100CCF012E9A000` | 1.1.5c | 10.4.0 | Unreal Engine 4.27, FMOD | NVN | — |
 | [ENDER MAGNOLIA: Bloom in the Mist](0100EF901E552000/README.md) | `0100EF901E552000` | 1.1.1 | 18.3.1 | Unreal Engine 5.4.4, FMOD | NVN | — |
+| [Enter the Gungeon](01009D60076F6000/README.md) | `01009D60076F6000` | 2.1.92 (Mac Breach verified) | 4.5.0 | Unity 2017.4.3f1 IL2CPP, Wwise | NVN | — |
 | [ESP Ra.De. Ψ](0100F9600E746000/README.md) | `0100F9600E746000` | 1.4.1 | 7.4.0 | M2's engine (`m2engage`), emulating Cave's 1998 arcade board in NROs | NVN | — |
 | [Eternal Palace Sakura](0100BC402704C000/README.md) | `0100BC402704C000` | 1.0.1 (Mac tutorial verified) | 21.4.7 | Unity 6000.0.75f1 IL2CPP, Wwise | NVN | — |
+| [Exit the Gungeon](0100DD30110CC000/README.md) | `0100DD30110CC000` | 2.1.3 (Mac opening verified) | 9.4.1 | Unity 2018.4.16f1 IL2CPP, Wwise | NVN | — |
 | [Factorio](01004200189F4000/README.md) | `01004200189F4000` | 2.0.76 | 21.4.2 | Wube Software's engine, SDL | OpenGL | — |
 | [FANTASY LIFE i: The Girl Who Steals Time](0100755017EE0000/README.md) | `0100755017EE0000` | 2.1.2 (Mac opening verified) | 18.3.7 | Unreal Engine 5, CRIWARE, EOS | NVN | [60 fps target](0100755017EE0000/README.md#frame-rate) |
 | [Farming Simulator 26: Nintendo Switch Edition](0100D440269E8000/README.md) | `0100D440269E8000` | 1.0.1.0 | 20.5.4 | GIANTS Engine | NVN | — |
@@ -678,6 +680,7 @@ Run `python3 dm/tools/docs_games.py` after changing `fps_target`, `fps_max`, `pr
 | [The Legend of Zelda: Tears of the Kingdom](0100F2C0115B6000/README.md) | `0100F2C0115B6000` | 1.4.3 | 20.5.22 | Nintendo EPD (sead / agl / gsys) | NVN | [60 fps target](0100F2C0115B6000/README.md#frame-rate) |
 | [The Legend of Zelda: Tears of the Kingdom – Nintendo Switch 2 Edition](0400F2C0115B6001/README.md) | `0400F2C0115B6001` | 1.4.3 (Switch 2) | 20.5.22 (Ounce) | Nintendo EPD (sead / agl / gsys) | NVN2 | — |
 | [The LEGO NINJAGO Movie Video Game](01007FC00206E000/README.md) | `01007FC00206E000` | 1.0.2 (Mac opening verified) | 1.3.1 | Traveller's Tales' engine | NVN | [60 fps target](01007FC00206E000/README.md#frame-rate) |
+| [The Messenger](0100DC300AC78000/README.md) | `0100DC300AC78000` | 2.0.3 (Mac opening verified) | 5.5.0 | Unity 2017.4.12f1 IL2CPP, FMOD | NVN | — |
 | [The Rise of the Golden Idol](01009F301D746000/README.md) | `01009F301D746000` | 1.5.0, 1.15.0 (Mac opening verified) | 18.3.2 | Unity 2022.3.38f1 IL2CPP, FMOD | NVN | — |
 | [The Rogue Prince of Persia](01008D9022462000/README.md) | `01008D9022462000` | 1.1.0 | 20.5.29 | Unity 6000.0.64f1 IL2CPP, FMOD | NVN | 60 fps target, [120 fps option](01008D9022462000/README.md#frame-rate) |
 | [The Room](010079400BEE0000/README.md) | `010079400BEE0000` | 1.1 (Mac tutorial verified) | 4.4.1 | Unity 2017.2.1p3 IL2CPP, FMOD | NVN | — |
