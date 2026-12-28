@@ -440,6 +440,7 @@ Run `python3 dm/tools/docs_games.py` after changing `fps_target`, `fps_max`, `pr
 | [NEEDY STREAMER OVERLOAD](0100918018510000/README.md) | `0100918018510000` | 1.4.0 | 17.5.8 | Unity 2022.3.22f1 IL2CPP, FMOD | NVN | — |
 | [NEO: The World Ends with You](010043B013C5C000/README.md) | `010043B013C5C000` | 1.03 (Mac opening verified) | 10.4.1 | Unity 2019.4.16f1 IL2CPP, CRIWARE, FMOD | NVN | — |
 | [Neon Abyss](0100BAB01113A000/README.md) | `0100BAB01113A000` | 1.0.7 (Mac opening verified) | 10.4.1 | Unity 2018.4.31f1 IL2CPP, FMOD, NintendoSDK_movie | NVN | — |
+| [Neon Abyss 2](010052002641E000/README.md) | `010052002641E000` | 1.0.2 (Mac opening verified) | 21.4.7 | Unity 6000.0.73f1 IL2CPP, FMOD, NintendoSDK_movie | NVN | [60 fps target](010052002641E000/README.md#frame-rate) |
 | [Neon White](0100B9201406A000/README.md) | `0100B9201406A000` | 1.0.2 | 13.3.7 | Unity 2020.3.21f1 IL2CPP, FMOD | NVN | — |
 | [Neva](01001D301B83A000/README.md) | `01001D301B83A000` | 1.3.4 | 18.3.2 | Unity 2022.3.50f1 IL2CPP, Wwise | NVN | — |
 | [New Pokémon Snap](0100F4300BF2C000/README.md) | `0100F4300BF2C000` | 2.0.1 | 10.8.2 | Bandai Namco, Wwise | NVN | — |
@@ -727,6 +728,7 @@ Run `python3 dm/tools/docs_games.py` after changing `fps_target`, `fps_max`, `pr
 | [Thronebreaker: The Witcher Tales](0100E910103B4000/README.md) | `0100E910103B4000` | 1.0.2 (provisional Mac profile) | 8.2.1 | Unity 2018.4.2f1 IL2CPP, Wwise | NVN | [60 fps target](0100E910103B4000/README.md#frame-rate) |
 | [Ticket to Ride](010081D01E246000/README.md) | `010081D01E246000` | 1.10.0 (Mac tested) | 20.5.19 | Unity 6000.0.60f1 IL2CPP, FMOD | NVN | — |
 | [Timespinner](0100DD300CF3A000/README.md) | `0100DD300CF3A000` | 1.0.2 (Mac opening verified) | 19.3.3 | FNA / .NET NativeAOT, SDL GPU | Vulkan | — |
+| [Tiny Thor](010002401AE94000/README.md) | `010002401AE94000` | 1.0.2 (Mac opening verified) | 16.2.0 | Monkey X (buildv86e) / Mojo2, NintendoSDK_movie | NVN / OpenGL | — |
 | [Tinykin](0100A73016576000/README.md) | `0100A73016576000` | 1.1.1 (Mac opening verified) | 14.3.0 | Unity 2020.3.35f1 IL2CPP, Wwise, FMOD, NintendoSDK_movie | NVN | [60 fps target](0100A73016576000/README.md#frame-rate) |
 | [Tomb Raider I-III Remastered Starring Lara Croft](010024601BB16000/README.md) | `010024601BB16000` | 1.1.4 (Mac opening verified) | 20.5.17 | Custom engine | OpenGL | — |
 | [Tomb Raider IV-VI Remastered](0100BC101C896000/README.md) | `0100BC101C896000` | 1.0.4 (Mac opening verified) | 20.5.15 | Custom engine | OpenGL | — |
