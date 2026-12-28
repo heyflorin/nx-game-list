@@ -331,6 +331,7 @@ Run `python3 dm/tools/docs_games.py` after changing `fps_target`, `fps_max`, `pr
 | [Ikaruga](01009F20086A0000/README.md) | `01009F20086A0000` | 1.0.2 (Mac Chapter 1 verified) | 3.5.0 | Treasure's engine, NintendoWare Atk | NVN | — |
 | [Immortals Fenyx Rising](01004A600EC0A000/README.md) | `01004A600EC0A000` | 1.3.4 (Mac prologue verified) | 10.4.0 | Ubisoft Anvil, Havok, Wwise | NVN | [60 fps target](01004A600EC0A000/README.md#frame-rate) |
 | [INAZUMA ELEVEN: Victory Road](0100B36008F90000/README.md) | `0100B36008F90000` | 7.3.0 (Mac opening verified) | 20.5.15 | Level-5's engine, CRIWARE, EOS/KITT | NVN | — |
+| [Indiana Jones and the Great Circle](0400C11023B5A000/README.md) | `0400C11023B5A000` | 1.0.3 (Switch 2, Mac Peru opening verified) | 21.4.2 (Ounce) | MachineGames Motor (id Tech 7+), Havok, Wwise, DLSS | NVN2 | — |
 | [Inscryption](010027F017B12000/README.md) | `010027F017B12000` | 1.34.0 (Mac opening verified) | 14.3.0 | Unity 2019.4.39f1 IL2CPP, FMOD, NintendoSDK_movie | NVN | [60 fps target](010027F017B12000/README.md#frame-rate) |
 | [INSIDE](0100D2D009028000/README.md) | `0100D2D009028000` | 1.0.3 (Mac opening verified) | 3.5.2 | Unity 5.6.4p2 IL2CPP, Wwise | NVN | [60 fps target](0100D2D009028000/README.md#frame-rate) |
 | [Into The Breach](010057D00B612000/README.md) | `010057D00B612000` | 1.2.88 (Mac opening verified) | 13.3.5 | Subset Games' engine, FMOD, Lua | NVN | — |
@@ -562,6 +563,7 @@ Run `python3 dm/tools/docs_games.py` after changing `fps_target`, `fps_max`, `pr
 | [Risk of Rain Returns](0100D1801A0F4000/README.md) | `0100D1801A0F4000` | 1.0.5 | 15.3.2 | GameMaker Studio 2 | OpenGL ES | — |
 | [RIVE: Ultimate Edition](010069C00401A000/README.md) | `010069C00401A000` | 1.22 | 8.2.0 | — | NVN | — |
 | [River City Girls 2](0100026016320000/README.md) | `0100026016320000` | 1.1.2 (Mac opening verified) | 14.3.0 | Unity 2019.4.39f1 IL2CPP, FMOD | NVN | — |
+| [River City Girls Zero](0100E2D015DEA000/README.md) | `0100E2D015DEA000` | 1.0.3 (Mac opening verified) | 13.3.2 | Limited Run Games Carbon Engine (SNES), NintendoSDK_movie | OpenGL | — |
 | [River City: Rival Showdown](0100C0401921A000/README.md) | `0100C0401921A000` | 1.0.4 (Mac opening verified) | 14.3.0 | Unity 2020.3.36f1 IL2CPP, FMOD | NVN | — |
 | [Rogue Legacy](010056500AD50000/README.md) | `010056500AD50000` | 1.0.1 (Mac tested) | 5.4.0 | MonoGame, XACT | NVN | — |
 | [Rogue Legacy 2](01007DA0134C0000/README.md) | `01007DA0134C0000` | 1.2.2 (Mac opening verified) | 16.2.0 | Unity 2020.3.47f1 IL2CPP, FMOD | NVN | — |
