@@ -324,6 +324,7 @@ Run `python3 dm/tools/docs_games.py` after changing `fps_target`, `fps_max`, `pr
 | [Hollow Knight: Silksong – Nintendo Switch 2 Edition](040013C00E930000/README.md) | `040013C00E930000` | 1.0.30000 (Mac opening tested) | 20.5.14 (Ounce) | Unity 6000.0.50f1 IL2CPP, FMOD | NVN2 | — |
 | [Horizon Chase 2](0100001019F6E000/README.md) | `0100001019F6E000` | 1.6.9 (Mac opening race verified) | 14.3.1 | Unreal Engine 4.27, FMOD | NVN | [60 fps target](0100001019F6E000/README.md#frame-rate) |
 | [Hyper Light Drifter - Special Edition](01003B200B372000/README.md) | `01003B200B372000` | 1.3.1 (Mac opening verified) | 4.5.0 | GameMaker, NintendoSDK_movie | OpenGL ES | — |
+| [Hyperdimension Neptunia Unlimited](01005A901EE3E000/README.md) | `01005A901EE3E000` | 1.03 (Mac opening verified) | 21.4.4 | Unity 6000.3.13f1 IL2CPP, CRIWARE, FMOD, NintendoSDK_movie | NVN | [60 fps target](01005A901EE3E000/README.md#frame-rate) |
 | [Hyrule Warriors: Age of Calamity](01002B00111A2000/README.md) | `01002B00111A2000` | 1.3.0 | 9.6.0 | Koei Tecmo's KTGL | NVN | [60 fps target](01002B00111A2000/README.md#frame-rate) |
 | [Hyrule Warriors: Age of Imprisonment](04003F40232DE000/README.md) | `04003F40232DE000` | v196608 (Switch 2) | 20.5.15 (Ounce) | Koei Tecmo's KTGL | NVN2 | — |
 | [Hyrule Warriors: Definitive Edition](0100AE00096EA000/README.md) | `0100AE00096EA000` | 1.0.1 | 3.5.1 | Koei Tecmo's KTGL | NVN | — |
@@ -752,6 +753,7 @@ Run `python3 dm/tools/docs_games.py` after changing `fps_target`, `fps_max`, `pr
 | [Two Point Hospital](010031200E044000/README.md) | `010031200E044000` | 1.0.14 (Mac opening verified) | 9.4.1 | Unity 2018.4.16f1 IL2CPP, FMOD | NVN | [60 fps target](010031200E044000/README.md#frame-rate) |
 | [Ultimate Chicken Horse](0100FCF002A58000/README.md) | `0100FCF002A58000` | 1.13.13.765 (Mac opening verified) | 18.3.5 | Unity 2021.3.45f1 IL2CPP, Wwise | NVN | — |
 | [ULTRA STREET FIGHTER II: The Final Challengers](01007330027EE000/README.md) | `01007330027EE000` | 1.1.1 | 1.3.1 | Capcom's MT Framework | NVN | — |
+| [Umineko When They Cry Saku: Symphony of Catbox and Dreams](01006A300BA2C000/README.md) | `01006A300BA2C000` | 1.0.3 (Mac opening verified) | 9.3.1 | Entergram's `shin::ADV` engine, NintendoSDK_movie | NVN | — |
 | [Unavowed](0100C18014DC0000/README.md) | `0100C18014DC0000` | 1.1.0 (Mac opening verified) | 10.4.1 | Adventure Game Studio, bgfx | Vulkan | — |
 | [Uncharted Waters IV with Power-Up Kit HD Version](0100F0E0136BE000/README.md) | `0100F0E0136BE000` | 1.0.2 (Mac tested) | 10.4.1 | Koei Tecmo's KTGL, KTSL2 | NVN | <!-- frame-rate-note --> [60 fps patch](0100F0E0136BE000/README.md#frame-rate) |
 | [Undertale](010080B00AD66000/README.md) | `010080B00AD66000` | 1.11 (Mac opening verified) | 4.5.0 | GameMaker | OpenGL ES | [60 fps target](010080B00AD66000/README.md#frame-rate) |
